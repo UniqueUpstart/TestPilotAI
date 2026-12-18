@@ -1,0 +1,656 @@
+{
+  "inventory": {
+    "files": [
+      {
+        "path": "README.md",
+        "language": "Text/config",
+        "bytes": 643,
+        "sha256": "e61124cb445afbcee1af2977ef72dd7f5817b80f920a3a4ae18c6fd6ab43ddb0",
+        "symbols": [],
+        "imports": [],
+        "test": false,
+        "syntax_error": null
+      },
+      {
+        "path": "inventory.cjs",
+        "language": "JavaScript",
+        "bytes": 982,
+        "sha256": "295fffbcf435e2db134093187f117a288e435efda608474fa0cc85cbc509e9ab",
+        "symbols": [
+          "subtotal",
+          "discount",
+          "checkout",
+          "Stock"
+        ],
+        "imports": [],
+        "test": false,
+        "syntax_error": null
+      },
+      {
+        "path": "package.json",
+        "language": "Text/config",
+        "bytes": 80,
+        "sha256": "fe1b78f02582a98e69fb07dd2f220b7c928fd263fa3196ecbf5aa49460ac32dd",
+        "symbols": [],
+        "imports": [],
+        "test": false,
+        "syntax_error": null
+      }
+    ],
+    "languages": {
+      "JavaScript": 1
+    },
+    "focus": "inventory.cjs",
+    "supported": [
+      "inventory.cjs"
+    ],
+    "root": "inventory-js",
+    "file_count": 3
+  },
+  "task": "Test the inventory/checkout API according to README contract. Probe boundary discounts, numeric rounding, invalid items, stock state. Use CommonJS exported functions/classes. No external side effects.",
+  "results": [
+    {
+      "strategy": "balanced",
+      "cases": [
+        {
+          "title": "subtotal sums price times quantity for valid items",
+          "category": "normal",
+          "rationale": "Contract defines subtotal as the sum of nonnegative unit prices times nonnegative integral quantities; 2*3 + 4*5 = 26.",
+          "target": "inventory.cjs",
+          "steps": [
+            {
+              "op": "new",
+              "class": "Stock",
+              "as": "s",
+              "args": [
+                0
+              ]
+            },
+            {
+              "op": "call",
+              "on": "module",
+              "name": "subtotal",
+              "args": [
+                [
+                  {
+                    "price": 2,
+                    "qty": 3
+                  },
+                  {
+                    "price": 4,
+                    "qty": 5
+                  }
+                ]
+              ],
+              "as": "r"
+            },
+            {
+              "op": "assert",
+              "on": "r",
+              "expect": {
+                "kind": "eq",
+                "value": 26
+              }
+            }
+          ],
+          "id": "I01",
+          "status": "PASS",
+          "actual": 26,
+          "expected": {
+            "kind": "eq",
+            "value": 26
+          },
+          "step": 3,
+          "ms": 0.991
+        },
+        {
+          "title": "subtotal rejects non-array items with TypeError",
+          "category": "exception",
+          "rationale": "README states non-array items raise TypeError.",
+          "target": "inventory.cjs",
+          "steps": [
+            {
+              "op": "throws",
+              "on": "module",
+              "name": "subtotal",
+              "args": [
+                "not-an-array"
+              ],
+              "error": "TypeError"
+            }
+          ],
+          "id": "I02",
+          "status": "PASS",
+          "actual": "TypeError",
+          "expected": {
+            "kind": "exception",
+            "value": "TypeError"
+          },
+          "step": 1,
+          "ms": 0.351
+        },
+        {
+          "title": "subtotal rejects negative quantity with RangeError",
+          "category": "exception",
+          "rationale": "README states negative or invalid inputs raise RangeError; qty -1 is invalid.",
+          "target": "inventory.cjs",
+          "steps": [
+            {
+              "op": "throws",
+              "on": "module",
+              "name": "subtotal",
+              "args": [
+                [
+                  {
+                    "price": 5,
+                    "qty": -1
+                  }
+                ]
+              ],
+              "error": "RangeError"
+            }
+          ],
+          "id": "I03",
+          "status": "PASS",
+          "actual": "RangeError",
+          "expected": {
+            "kind": "exception",
+            "value": "RangeError"
+          },
+          "step": 1,
+          "ms": 0.219
+        },
+        {
+          "title": "discount at exactly 100 is 10 percent",
+          "category": "boundary",
+          "rationale": "README contract: orders of 100 or more receive a 10% discount, so discount(100) must be 10. The source comment flags a seeded boundary defect at this threshold.",
+          "target": "inventory.cjs",
+          "steps": [
+            {
+              "op": "call",
+              "on": "module",
+              "name": "discount",
+              "args": [
+                100
+              ],
+              "as": "d"
+            },
+            {
+              "op": "assert",
+              "on": "d",
+              "expect": {
+                "kind": "approx",
+                "value": 10
+              }
+            }
+          ],
+          "id": "I04",
+          "status": "FAIL",
+          "actual": 0,
+          "expected": {
+            "kind": "approx",
+            "value": 10
+          },
+          "step": 2,
+          "ms": 0.218
+        },
+        {
+          "title": "checkout rounds discounted total to cents",
+          "category": "numeric",
+          "rationale": "Contract: checkout rounds to cents. For subtotal 100.05 with 10% discount, 100.05*0.9 = 90.045, which rounds to 90.05 (half-up to cents).",
+          "target": "inventory.cjs",
+          "steps": [
+            {
+              "op": "call",
+              "on": "module",
+              "name": "checkout",
+              "args": [
+                [
+                  {
+                    "price": 100.05,
+                    "qty": 1
+                  }
+                ]
+              ],
+              "as": "c"
+            },
+            {
+              "op": "assert",
+              "on": "c",
+              "expect": {
+                "kind": "approx",
+                "value": 90.05
+              }
+            }
+          ],
+          "id": "I05",
+          "status": "PASS",
+          "actual": 90.05,
+          "expected": {
+            "kind": "approx",
+            "value": 90.05
+          },
+          "step": 2,
+          "ms": 0.228
+        },
+        {
+          "title": "Stock reserve and release update quantity and reject invalid operations without mutation",
+          "category": "state",
+          "rationale": "Contract: reserve accepts positive integers not larger than available stock; release increments by positive integer; invalid operations raise RangeError and must not change stock. Starting at 5, reserve(3) leaves 2, reserve(3) fails leaving 2, release(4) yields 6, release(0) fails leaving 6.",
+          "target": "inventory.cjs",
+          "steps": [
+            {
+              "op": "new",
+              "class": "Stock",
+              "as": "s",
+              "args": [
+                5
+              ]
+            },
+            {
+              "op": "call",
+              "on": "s",
+              "name": "reserve",
+              "args": [
+                3
+              ],
+              "as": "r1"
+            },
+            {
+              "op": "assert",
+              "on": "r1",
+              "expect": {
+                "kind": "eq",
+                "value": 2
+              }
+            },
+            {
+              "op": "throws",
+              "on": "s",
+              "name": "reserve",
+              "args": [
+                3
+              ],
+              "error": "RangeError"
+            },
+            {
+              "op": "assert",
+              "on": "s",
+              "name": "qty",
+              "expect": {
+                "kind": "eq",
+                "value": 2
+              }
+            },
+            {
+              "op": "call",
+              "on": "s",
+              "name": "release",
+              "args": [
+                4
+              ],
+              "as": "r2"
+            },
+            {
+              "op": "assert",
+              "on": "r2",
+              "expect": {
+                "kind": "eq",
+                "value": 6
+              }
+            },
+            {
+              "op": "throws",
+              "on": "s",
+              "name": "release",
+              "args": [
+                0
+              ],
+              "error": "RangeError"
+            },
+            {
+              "op": "assert",
+              "on": "s",
+              "name": "qty",
+              "expect": {
+                "kind": "eq",
+                "value": 6
+              }
+            }
+          ],
+          "id": "I06",
+          "status": "PASS",
+          "actual": 6,
+          "expected": {
+            "kind": "eq",
+            "value": 6
+          },
+          "step": 9,
+          "ms": 0.331
+        },
+        {
+          "title": "discount just below 100 is zero",
+          "category": "boundary",
+          "rationale": "README grants the 10% discount only to orders of 100 or more, so 99.99 must receive no discount.",
+          "target": "inventory.cjs",
+          "steps": [
+            {
+              "op": "call",
+              "on": "module",
+              "name": "discount",
+              "args": [
+                99.99
+              ],
+              "as": "d"
+            },
+            {
+              "op": "assert",
+              "on": "d",
+              "expect": {
+                "kind": "eq",
+                "value": 0
+              }
+            }
+          ],
+          "id": "F01",
+          "status": "PASS",
+          "actual": 0,
+          "expected": {
+            "kind": "eq",
+            "value": 0
+          },
+          "step": 2,
+          "ms": 0.966
+        },
+        {
+          "title": "discount just above 100 is 10 percent",
+          "category": "boundary",
+          "rationale": "README grants a 10% discount for totals of 100 or more; 100.01 should therefore yield 10.001.",
+          "target": "inventory.cjs",
+          "steps": [
+            {
+              "op": "call",
+              "on": "module",
+              "name": "discount",
+              "args": [
+                100.01
+              ],
+              "as": "d"
+            },
+            {
+              "op": "assert",
+              "on": "d",
+              "expect": {
+                "kind": "approx",
+                "value": 10.001
+              }
+            }
+          ],
+          "id": "F02",
+          "status": "PASS",
+          "actual": 10.001000000000001,
+          "expected": {
+            "kind": "approx",
+            "value": 10.001
+          },
+          "step": 2,
+          "ms": 0.241
+        },
+        {
+          "title": "subtotal rejects negative price with RangeError",
+          "category": "exception",
+          "rationale": "README states negative or invalid inputs raise RangeError; a negative unit price is invalid.",
+          "target": "inventory.cjs",
+          "steps": [
+            {
+              "op": "throws",
+              "on": "module",
+              "name": "subtotal",
+              "args": [
+                [
+                  {
+                    "price": -1,
+                    "qty": 2
+                  }
+                ]
+              ],
+              "error": "RangeError"
+            }
+          ],
+          "id": "F03",
+          "status": "PASS",
+          "actual": "RangeError",
+          "expected": {
+            "kind": "exception",
+            "value": "RangeError"
+          },
+          "step": 1,
+          "ms": 0.428
+        },
+        {
+          "title": "subtotal rejects non-integer quantity with RangeError",
+          "category": "exception",
+          "rationale": "README requires nonnegative integral quantities; a fractional quantity is invalid and must raise RangeError.",
+          "target": "inventory.cjs",
+          "steps": [
+            {
+              "op": "throws",
+              "on": "module",
+              "name": "subtotal",
+              "args": [
+                [
+                  {
+                    "price": 2,
+                    "qty": 1.5
+                  }
+                ]
+              ],
+              "error": "RangeError"
+            }
+          ],
+          "id": "F04",
+          "status": "PASS",
+          "actual": "RangeError",
+          "expected": {
+            "kind": "exception",
+            "value": "RangeError"
+          },
+          "step": 1,
+          "ms": 0.176
+        },
+        {
+          "title": "Stock rejects invalid constructor quantity",
+          "category": "exception",
+          "rationale": "README says Stock accepts only nonnegative integer quantities; a negative constructor quantity must raise RangeError.",
+          "target": "inventory.cjs",
+          "steps": [
+            {
+              "op": "throws",
+              "on": "module",
+              "name": "Stock",
+              "args": [
+                -1
+              ],
+              "error": "RangeError"
+            }
+          ],
+          "id": "F05",
+          "status": "FAIL",
+          "actual": "TypeError",
+          "expected": {
+            "kind": "exception",
+            "value": "RangeError"
+          },
+          "step": 1,
+          "ms": 0.568
+        },
+        {
+          "title": "Stock reserve rejects non-positive and over-available quantities without mutation",
+          "category": "state",
+          "rationale": "README says reserve accepts only positive integers not larger than available stock and invalid operations must not change stock.",
+          "target": "inventory.cjs",
+          "steps": [
+            {
+              "op": "new",
+              "class": "Stock",
+              "as": "s",
+              "args": [
+                2
+              ]
+            },
+            {
+              "op": "throws",
+              "on": "s",
+              "name": "reserve",
+              "args": [
+                0
+              ],
+              "error": "RangeError"
+            },
+            {
+              "op": "assert",
+              "on": "s",
+              "name": "qty",
+              "expect": {
+                "kind": "eq",
+                "value": 2
+              }
+            },
+            {
+              "op": "throws",
+              "on": "s",
+              "name": "reserve",
+              "args": [
+                3
+              ],
+              "error": "RangeError"
+            },
+            {
+              "op": "assert",
+              "on": "s",
+              "name": "qty",
+              "expect": {
+                "kind": "eq",
+                "value": 2
+              }
+            }
+          ],
+          "id": "F06",
+          "status": "PASS",
+          "actual": 2,
+          "expected": {
+            "kind": "eq",
+            "value": 2
+          },
+          "step": 5,
+          "ms": 0.352
+        }
+      ],
+      "logs": [
+        {
+          "phase": "DISCOVER",
+          "detail": "3 sources, focus=inventory.cjs"
+        },
+        {
+          "phase": "PLAN",
+          "detail": "6 dynamically generated tests, deepseek-flash"
+        },
+        {
+          "phase": "OBSERVE",
+          "detail": "1 assertion failures; 0 errors"
+        },
+        {
+          "phase": "REPLAN",
+          "detail": "6 dynamically generated follow-up tests"
+        },
+        {
+          "phase": "EXECUTE",
+          "detail": "{'total': 6, 'passed': 5, 'failed': 1, 'errors': 0, 'executable': 6, 'trace_lines': 0, 'categories': 3}"
+        },
+        {
+          "phase": "STOP",
+          "detail": "case budget reached"
+        }
+      ],
+      "metrics": {
+        "total": 12,
+        "passed": 10,
+        "failed": 2,
+        "errors": 0,
+        "executable": 12,
+        "trace_lines": 0,
+        "categories": 5
+      },
+      "trace": {},
+      "tools": [
+        {
+          "tool": "js-dsl-worker",
+          "count": 6,
+          "exit": 0,
+          "seconds": 0.06,
+          "error": null
+        },
+        {
+          "tool": "js-dsl-worker",
+          "count": 6,
+          "exit": 0,
+          "seconds": 0.071,
+          "error": null
+        }
+      ],
+      "api_calls": [
+        {
+          "tag": "I",
+          "model": "deepseek-flash",
+          "request_id": "9381c9e1-705c-4241-bf24-3a92b6df9de5",
+          "usage": {
+            "prompt_tokens": 1059,
+            "completion_tokens": 833,
+            "total_tokens": 1892,
+            "prompt_tokens_details": {
+              "cached_tokens": 256
+            },
+            "prompt_cache_hit_tokens": 256,
+            "prompt_cache_miss_tokens": 803
+          },
+          "finish_reason": "stop",
+          "seconds": 4.832
+        },
+        {
+          "tag": "F",
+          "model": "deepseek-flash",
+          "request_id": "dcbaa56f-d806-48ff-a331-ab37ba742076",
+          "usage": {
+            "prompt_tokens": 2266,
+            "completion_tokens": 864,
+            "total_tokens": 3130,
+            "prompt_tokens_details": {
+              "cached_tokens": 768
+            },
+            "prompt_cache_hit_tokens": 768,
+            "prompt_cache_miss_tokens": 1498
+          },
+          "finish_reason": "stop",
+          "seconds": 6.772
+        },
+        {
+          "tag": "F-retry1",
+          "model": "deepseek-flash",
+          "request_id": "5354c1e3-c8a9-4765-8c0c-106a0f3dd12c",
+          "usage": {
+            "prompt_tokens": 3384,
+            "completion_tokens": 610,
+            "total_tokens": 3994,
+            "prompt_tokens_details": {
+              "cached_tokens": 2176
+            },
+            "prompt_cache_hit_tokens": 2176,
+            "prompt_cache_miss_tokens": 1208
+          },
+          "finish_reason": "stop",
+          "seconds": 4.195
+        }
+      ]
+    }
+  ]
+}

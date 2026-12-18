@@ -1,0 +1,6533 @@
+{
+  "inventory": {
+    "files": [
+      {
+        "path": "calculator-project/c++/CMakeLists.txt",
+        "language": "Text/config",
+        "bytes": 521,
+        "sha256": "a1840a651c3ca946ce345ec6b3c785dea5bb1a3b43d00a37bd4b0c146f964eb8",
+        "symbols": [],
+        "imports": [],
+        "test": false,
+        "syntax_error": null
+      },
+      {
+        "path": "calculator-project/c++/Calculator.cpp",
+        "language": "C++",
+        "bytes": 15941,
+        "sha256": "11136a4281768ca5df9bfa3eabfe11b92c8c88a9b6d8ce62945dd77846e89db9",
+        "symbols": [],
+        "imports": [],
+        "test": false,
+        "syntax_error": null
+      },
+      {
+        "path": "calculator-project/c++/Calculator.h",
+        "language": "Text/config",
+        "bytes": 2195,
+        "sha256": "e6d3032b1b3863311e2e13b021a28cb7684c3da92ed1f659f30dea01c2765b78",
+        "symbols": [],
+        "imports": [],
+        "test": false,
+        "syntax_error": null
+      },
+      {
+        "path": "calculator-project/c++/MainWindow.cpp",
+        "language": "C++",
+        "bytes": 14701,
+        "sha256": "0b5bd0a9584b367ae3ac0a2b89612a00c883fc1463c4d10eaf1d50e7afa47eb0",
+        "symbols": [],
+        "imports": [],
+        "test": false,
+        "syntax_error": null
+      },
+      {
+        "path": "calculator-project/c++/MainWindow.h",
+        "language": "Text/config",
+        "bytes": 1569,
+        "sha256": "ecfd5571992a410ac0a5091b2f8bb770412045cfe218ed09fa5ab9eb781189ba",
+        "symbols": [],
+        "imports": [],
+        "test": false,
+        "syntax_error": null
+      },
+      {
+        "path": "calculator-project/c++/README.md",
+        "language": "Text/config",
+        "bytes": 1432,
+        "sha256": "657cea5d02a1f068ee27c0f9fcb92467f4dc285592de60087405cf2847c0226d",
+        "symbols": [],
+        "imports": [],
+        "test": false,
+        "syntax_error": null
+      },
+      {
+        "path": "calculator-project/c++/main.cpp",
+        "language": "C++",
+        "bytes": 357,
+        "sha256": "29301878f2016843dc5445c2a0c98713c121c4d9226ce8c41bc4453968c3e897",
+        "symbols": [],
+        "imports": [],
+        "test": false,
+        "syntax_error": null
+      },
+      {
+        "path": "calculator-project/java/Calculator.java",
+        "language": "Java",
+        "bytes": 8469,
+        "sha256": "501c1c6e1eb7e0bf7b0aaf023f4f1e1036b22b8a466883800f6ea3c7d3d2baa2",
+        "symbols": [],
+        "imports": [],
+        "test": false,
+        "syntax_error": null
+      },
+      {
+        "path": "calculator-project/java/ExpressionParser.java",
+        "language": "Java",
+        "bytes": 4997,
+        "sha256": "7da6cc0ea00d359393fab2620acba0f6ed5a70a469650744042e5c7f38524cb8",
+        "symbols": [],
+        "imports": [],
+        "test": false,
+        "syntax_error": null
+      },
+      {
+        "path": "calculator-project/java/Main.java",
+        "language": "Java",
+        "bytes": 1332,
+        "sha256": "941528343d95533cab4d17e6efbea9061e4e84fbde35408ec243e760507dde36",
+        "symbols": [],
+        "imports": [],
+        "test": false,
+        "syntax_error": null
+      },
+      {
+        "path": "calculator-project/java/MainWindow.java",
+        "language": "Java",
+        "bytes": 12869,
+        "sha256": "011ba42d4795a56f40fc3eb522f6cc763e35a7dc11f18de18fca45a17890feb5",
+        "symbols": [],
+        "imports": [],
+        "test": false,
+        "syntax_error": null
+      },
+      {
+        "path": "calculator-project/java/README.md",
+        "language": "Text/config",
+        "bytes": 5239,
+        "sha256": "d473f0fa37954319331becec8b68b6dad621d45d9e32fb8a3d1d7512167ad340",
+        "symbols": [],
+        "imports": [],
+        "test": false,
+        "syntax_error": null
+      },
+      {
+        "path": "calculator-project/javascript/index.html",
+        "language": "Text/config",
+        "bytes": 3889,
+        "sha256": "468bf4285bb0011f9c40ad66e7f4ae139339501225d7157242034e3a54ab01ec",
+        "symbols": [],
+        "imports": [],
+        "test": false,
+        "syntax_error": null
+      },
+      {
+        "path": "calculator-project/javascript/script.js",
+        "language": "JavaScript",
+        "bytes": 9754,
+        "sha256": "a87f1ca7db75a34038d8a3d189aa4da70a92db31d17117b2f9969003b294bfe4",
+        "symbols": [
+          "Calculator",
+          "inputNumber",
+          "inputOperator",
+          "inputFunction",
+          "inputConstant",
+          "clearAll",
+          "clearEntry",
+          "deleteLast",
+          "calculate",
+          "toggleMode"
+        ],
+        "imports": [],
+        "test": false,
+        "syntax_error": null
+      },
+      {
+        "path": "calculator-project/javascript/style.css",
+        "language": "Text/config",
+        "bytes": 3447,
+        "sha256": "fb6f87f2537d18ee86ae26a11b52195e262964fc26d1cbdc7738253871f67607",
+        "symbols": [],
+        "imports": [],
+        "test": false,
+        "syntax_error": null
+      },
+      {
+        "path": "calculator-project/javascript/style.qss",
+        "language": "Text/config",
+        "bytes": 2869,
+        "sha256": "b1ad8ecf35f52d0c284e62618580b6dd25b3386f1991902b36b88d7978a07be6",
+        "symbols": [],
+        "imports": [],
+        "test": false,
+        "syntax_error": null
+      },
+      {
+        "path": "calculator-project/javascript/直接点击index.html即可运行，无需配置环境.txt",
+        "language": "Text/config",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "symbols": [],
+        "imports": [],
+        "test": false,
+        "syntax_error": null
+      },
+      {
+        "path": "calculator-project/python/README.md",
+        "language": "Text/config",
+        "bytes": 3287,
+        "sha256": "e326cc13e387d960e3da993079c390b21627a9f83b28b80cd2a701c8fb77e14d",
+        "symbols": [],
+        "imports": [],
+        "test": false,
+        "syntax_error": null
+      },
+      {
+        "path": "calculator-project/python/calculator.py",
+        "language": "Python",
+        "bytes": 8190,
+        "sha256": "cfd33139f847c3f754e47c28708dc962624de72f325a3af0a5205ca6b3f6cb6b",
+        "symbols": [
+          "Calculator class: update_display(), input_number(), input_operator(), input_function(), input_constant(), clear_all(), clear_entry(), delete_last(), to_radians(), to_degrees(), factorial(), evaluate_function(), evaluate_expression(), calculate(), format_result(), toggle_mode()"
+        ],
+        "imports": [
+          "math",
+          "re"
+        ],
+        "test": false,
+        "syntax_error": null
+      },
+      {
+        "path": "calculator-project/python/main.py",
+        "language": "Python",
+        "bytes": 1156,
+        "sha256": "ad44eae81bfc042eaba44b1dbff72d7a362c20d188561faf767d80c2445c7675",
+        "symbols": [
+          "main()"
+        ],
+        "imports": [
+          "sys",
+          "main_window"
+        ],
+        "test": false,
+        "syntax_error": null
+      },
+      {
+        "path": "calculator-project/python/main_window.py",
+        "language": "Python",
+        "bytes": 17523,
+        "sha256": "b70af1181a04d24ca71c21c963b258a421a80042ee84d154f5fc61c9f429374e",
+        "symbols": [
+          "MainWindow class: init_ui(), create_button(), load_style(), on_display_update(), update_display(), on_error_timeout(), input_number(), input_operator(), input_function(), input_constant(), clear_all(), clear_entry(), delete_last(), calculate(), toggle_mode(), keyPressEvent()"
+        ],
+        "imports": [
+          "os",
+          "sys",
+          "calculator"
+        ],
+        "test": false,
+        "syntax_error": null
+      },
+      {
+        "path": "calculator-project/python/style.qss",
+        "language": "Text/config",
+        "bytes": 2851,
+        "sha256": "571028c4f7f8ce7efe952b3810a983551953d574e45d2020e5713504ee3df342",
+        "symbols": [],
+        "imports": [],
+        "test": false,
+        "syntax_error": null
+      },
+      {
+        "path": "calculator-project/python/双击运行计算器.bat即可运行.txt",
+        "language": "Text/config",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "symbols": [],
+        "imports": [],
+        "test": false,
+        "syntax_error": null
+      }
+    ],
+    "languages": {
+      "C++": 3,
+      "Java": 4,
+      "JavaScript": 1,
+      "Python": 3
+    },
+    "focus": "calculator-project/python/calculator.py",
+    "supported": [
+      "calculator-project/python/calculator.py",
+      "calculator-project/javascript/script.js",
+      "calculator-project/python/main_window.py",
+      "calculator-project/python/main.py"
+    ],
+    "root": "calculator-source",
+    "file_count": 23
+  },
+  "task": "Test the selected scientific calculator core using math and user-facing calculator behavior as independently specified oracle. Supported functions: arithmetic + - × ÷ and powers, precedence and parentheses, scientific functions sin/cos/tan, log/ln/sqrt/factorial/abs; DEG/RAD modes, pi and e constants, invalid math displays an error, decimal/large/small numeric display, clear/delete/continuous operations. Test normal, boundary, invalid, and state interaction. Use actual Calculator public methods for UI-like sequences and calculate for display; evaluate_expression for pure expression if useful. Avoid arbitrary Python expressions and expensive operations; no security probing. Scientific notation entered directly is an assumption unless it follows from previously formatted output; tangent singularity handling may be ambiguous, label it. Use independent mathematical expectations, not the source implementation. Test focus only. ",
+  "results": [
+    {
+      "strategy": "oneshot",
+      "cases": [
+        {
+          "id": "I01",
+          "title": "Initial display and clear-all reset state",
+          "category": "state",
+          "rationale": "A fresh calculator should show 0 with empty history; clear_all should restore that initial state after input.",
+          "target": "calculator-project/python/calculator.py",
+          "steps": [
+            {
+              "op": "new",
+              "class": "Calculator",
+              "as": "calc",
+              "args": []
+            },
+            {
+              "op": "assert",
+              "on": "calc",
+              "name": "current",
+              "expect": {
+                "kind": "eq",
+                "value": "0"
+              }
+            },
+            {
+              "op": "assert",
+              "on": "calc",
+              "name": "history",
+              "expect": {
+                "kind": "eq",
+                "value": ""
+              }
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "input_number",
+              "args": [
+                "7"
+              ]
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "input_operator",
+              "args": [
+                "+"
+              ]
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "input_number",
+              "args": [
+                "8"
+              ]
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "clear_all",
+              "args": []
+            },
+            {
+              "op": "assert",
+              "on": "calc",
+              "name": "current",
+              "expect": {
+                "kind": "eq",
+                "value": "0"
+              }
+            },
+            {
+              "op": "assert",
+              "on": "calc",
+              "name": "history",
+              "expect": {
+                "kind": "eq",
+                "value": ""
+              }
+            }
+          ],
+          "status": "PASS",
+          "actual": "",
+          "expected": {
+            "kind": "eq",
+            "value": ""
+          },
+          "step": 9,
+          "ms": 1.195
+        },
+        {
+          "id": "I02",
+          "title": "Arithmetic precedence with multiplication and addition",
+          "category": "normal",
+          "rationale": "Standard precedence requires 2 + 3 × 4 = 14, not 20.",
+          "target": "calculator-project/python/calculator.py",
+          "steps": [
+            {
+              "op": "new",
+              "class": "Calculator",
+              "as": "calc",
+              "args": []
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "input_number",
+              "args": [
+                "2"
+              ]
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "input_operator",
+              "args": [
+                "+"
+              ]
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "input_number",
+              "args": [
+                "3"
+              ]
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "input_operator",
+              "args": [
+                "×"
+              ]
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "input_number",
+              "args": [
+                "4"
+              ]
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "calculate",
+              "args": []
+            },
+            {
+              "op": "assert",
+              "on": "calc",
+              "name": "current",
+              "expect": {
+                "kind": "eq",
+                "value": "14"
+              }
+            }
+          ],
+          "status": "PASS",
+          "actual": "14",
+          "expected": {
+            "kind": "eq",
+            "value": "14"
+          },
+          "step": 8,
+          "ms": 3.292
+        },
+        {
+          "id": "I03",
+          "title": "Parentheses override precedence",
+          "category": "normal",
+          "rationale": "Parenthesized addition must be evaluated before multiplication: (2 + 3) × 4 = 20.",
+          "target": "calculator-project/python/calculator.py",
+          "steps": [
+            {
+              "op": "new",
+              "class": "Calculator",
+              "as": "calc",
+              "args": []
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "input_operator",
+              "args": [
+                "("
+              ]
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "input_number",
+              "args": [
+                "2"
+              ]
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "input_operator",
+              "args": [
+                "+"
+              ]
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "input_number",
+              "args": [
+                "3"
+              ]
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "input_operator",
+              "args": [
+                ")"
+              ]
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "input_operator",
+              "args": [
+                "×"
+              ]
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "input_number",
+              "args": [
+                "4"
+              ]
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "calculate",
+              "args": []
+            },
+            {
+              "op": "assert",
+              "on": "calc",
+              "name": "current",
+              "expect": {
+                "kind": "eq",
+                "value": "20"
+              }
+            }
+          ],
+          "status": "PASS",
+          "actual": "20",
+          "expected": {
+            "kind": "eq",
+            "value": "20"
+          },
+          "step": 10,
+          "ms": 1.734
+        },
+        {
+          "id": "I04",
+          "title": "Power operation and right-associative exponentiation",
+          "category": "boundary",
+          "rationale": "2^3^2 is conventionally right-associative and equals 2^(3^2)=512; this checks power precedence and associativity.",
+          "target": "calculator-project/python/calculator.py",
+          "steps": [
+            {
+              "op": "new",
+              "class": "Calculator",
+              "as": "calc",
+              "args": []
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "input_number",
+              "args": [
+                "2"
+              ]
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "input_operator",
+              "args": [
+                "^"
+              ]
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "input_number",
+              "args": [
+                "3"
+              ]
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "input_operator",
+              "args": [
+                "^"
+              ]
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "input_number",
+              "args": [
+                "2"
+              ]
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "calculate",
+              "args": []
+            },
+            {
+              "op": "assert",
+              "on": "calc",
+              "name": "current",
+              "expect": {
+                "kind": "eq",
+                "value": "512"
+              }
+            }
+          ],
+          "status": "PASS",
+          "actual": "512",
+          "expected": {
+            "kind": "eq",
+            "value": "512"
+          },
+          "step": 8,
+          "ms": 0.724
+        },
+        {
+          "id": "I05",
+          "title": "Division by zero displays error",
+          "category": "invalid",
+          "rationale": "Division by zero is undefined and should produce the calculator error display rather than a numeric result.",
+          "target": "calculator-project/python/calculator.py",
+          "steps": [
+            {
+              "op": "new",
+              "class": "Calculator",
+              "as": "calc",
+              "args": []
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "input_number",
+              "args": [
+                "1"
+              ]
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "input_operator",
+              "args": [
+                "÷"
+              ]
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "input_number",
+              "args": [
+                "0"
+              ]
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "calculate",
+              "args": []
+            },
+            {
+              "op": "assert",
+              "on": "calc",
+              "name": "current",
+              "expect": {
+                "kind": "eq",
+                "value": "错误"
+              }
+            }
+          ],
+          "status": "PASS",
+          "actual": "错误",
+          "expected": {
+            "kind": "eq",
+            "value": "错误"
+          },
+          "step": 6,
+          "ms": 0.817
+        },
+        {
+          "id": "I06",
+          "title": "Square root of negative number is invalid",
+          "category": "invalid",
+          "rationale": "The real square root of a negative number is undefined, so the calculator should display an error.",
+          "target": "calculator-project/python/calculator.py",
+          "steps": [
+            {
+              "op": "new",
+              "class": "Calculator",
+              "as": "calc",
+              "args": []
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "input_function",
+              "args": [
+                "sqrt"
+              ]
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "input_operator",
+              "args": [
+                "-"
+              ]
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "input_number",
+              "args": [
+                "4"
+              ]
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "input_operator",
+              "args": [
+                "]"
+              ]
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "calculate",
+              "args": []
+            },
+            {
+              "op": "assert",
+              "on": "calc",
+              "name": "current",
+              "expect": {
+                "kind": "eq",
+                "value": "错误"
+              }
+            }
+          ],
+          "status": "PASS",
+          "actual": "错误",
+          "expected": {
+            "kind": "eq",
+            "value": "错误"
+          },
+          "step": 7,
+          "ms": 0.548
+        },
+        {
+          "id": "I07",
+          "title": "Factorial of nonnegative integer",
+          "category": "normal",
+          "rationale": "5! = 120 by definition of factorial.",
+          "target": "calculator-project/python/calculator.py",
+          "steps": [
+            {
+              "op": "new",
+              "class": "Calculator",
+              "as": "calc",
+              "args": []
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "input_function",
+              "args": [
+                "factorial"
+              ]
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "input_number",
+              "args": [
+                "5"
+              ]
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "input_operator",
+              "args": [
+                ")"
+              ]
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "calculate",
+              "args": []
+            },
+            {
+              "op": "assert",
+              "on": "calc",
+              "name": "current",
+              "expect": {
+                "kind": "eq",
+                "value": "120"
+              }
+            }
+          ],
+          "status": "PASS",
+          "actual": "120",
+          "expected": {
+            "kind": "eq",
+            "value": "120"
+          },
+          "step": 6,
+          "ms": 0.738
+        },
+        {
+          "id": "I08",
+          "title": "Factorial of negative integer is invalid",
+          "category": "invalid",
+          "rationale": "Factorial is not defined for negative integers, so an error display is expected.",
+          "target": "calculator-project/python/calculator.py",
+          "steps": [
+            {
+              "op": "new",
+              "class": "Calculator",
+              "as": "calc",
+              "args": []
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "input_function",
+              "args": [
+                "factorial"
+              ]
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "input_operator",
+              "args": [
+                "-"
+              ]
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "input_number",
+              "args": [
+                "1"
+              ]
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "input_operator",
+              "args": [
+                "]"
+              ]
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "calculate",
+              "args": []
+            },
+            {
+              "op": "assert",
+              "on": "calc",
+              "name": "current",
+              "expect": {
+                "kind": "eq",
+                "value": "错误"
+              }
+            }
+          ],
+          "status": "PASS",
+          "actual": "错误",
+          "expected": {
+            "kind": "eq",
+            "value": "错误"
+          },
+          "step": 7,
+          "ms": 0.604
+        },
+        {
+          "id": "I09",
+          "title": "Sine in degree mode",
+          "category": "normal",
+          "rationale": "In DEG mode, sin(30°) = 0.5.",
+          "target": "calculator-project/python/calculator.py",
+          "steps": [
+            {
+              "op": "new",
+              "class": "Calculator",
+              "as": "calc",
+              "args": []
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "input_function",
+              "args": [
+                "sin"
+              ]
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "input_number",
+              "args": [
+                "3"
+              ]
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "input_number",
+              "args": [
+                "0"
+              ]
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "input_operator",
+              "args": [
+                ")"
+              ]
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "calculate",
+              "args": []
+            },
+            {
+              "op": "assert",
+              "on": "calc",
+              "name": "current",
+              "expect": {
+                "kind": "approx",
+                "value": 0.5
+              }
+            }
+          ],
+          "status": "PASS",
+          "actual": "0.5",
+          "expected": {
+            "kind": "approx",
+            "value": 0.5
+          },
+          "step": 7,
+          "ms": 1.044
+        },
+        {
+          "id": "I10",
+          "title": "Cosine in radian mode after toggle",
+          "category": "state",
+          "rationale": "After toggling from DEG to RAD, cos(π) = -1; this checks mode state affects evaluation.",
+          "target": "calculator-project/python/calculator.py",
+          "steps": [
+            {
+              "op": "new",
+              "class": "Calculator",
+              "as": "calc",
+              "args": []
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "toggle_mode",
+              "args": []
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "input_function",
+              "args": [
+                "cos"
+              ]
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "input_constant",
+              "args": [
+                "π"
+              ]
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "input_operator",
+              "args": [
+                ")"
+              ]
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "calculate",
+              "args": []
+            },
+            {
+              "op": "assert",
+              "on": "calc",
+              "name": "current",
+              "expect": {
+                "kind": "approx",
+                "value": -1
+              }
+            }
+          ],
+          "status": "PASS",
+          "actual": "-1",
+          "expected": {
+            "kind": "approx",
+            "value": -1
+          },
+          "step": 7,
+          "ms": 0.766
+        },
+        {
+          "id": "I11",
+          "title": "Logarithm and natural logarithm of one",
+          "category": "boundary",
+          "rationale": "log10(1) = 0 and ln(1) = 0 are exact boundary values for logarithmic functions.",
+          "target": "calculator-project/python/calculator.py",
+          "steps": [
+            {
+              "op": "new",
+              "class": "Calculator",
+              "as": "calc",
+              "args": []
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "input_function",
+              "args": [
+                "log"
+              ]
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "input_number",
+              "args": [
+                "1"
+              ]
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "input_operator",
+              "args": [
+                ")"
+              ]
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "calculate",
+              "args": []
+            },
+            {
+              "op": "assert",
+              "on": "calc",
+              "name": "current",
+              "expect": {
+                "kind": "eq",
+                "value": "0"
+              }
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "clear_all",
+              "args": []
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "input_function",
+              "args": [
+                "ln"
+              ]
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "input_number",
+              "args": [
+                "1"
+              ]
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "input_operator",
+              "args": [
+                ")"
+              ]
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "calculate",
+              "args": []
+            },
+            {
+              "op": "assert",
+              "on": "calc",
+              "name": "current",
+              "expect": {
+                "kind": "eq",
+                "value": "0"
+              }
+            }
+          ],
+          "status": "PASS",
+          "actual": "0",
+          "expected": {
+            "kind": "eq",
+            "value": "0"
+          },
+          "step": 12,
+          "ms": 0.935
+        },
+        {
+          "id": "I12",
+          "title": "Delete and clear-entry editing behavior",
+          "category": "state",
+          "rationale": "Delete should remove the last entered character, and clear_entry should reset only the current entry to 0 while preserving calculator usability.",
+          "target": "calculator-project/python/calculator.py",
+          "steps": [
+            {
+              "op": "new",
+              "class": "Calculator",
+              "as": "calc",
+              "args": []
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "input_number",
+              "args": [
+                "1"
+              ]
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "input_number",
+              "args": [
+                "2"
+              ]
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "input_number",
+              "args": [
+                "3"
+              ]
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "delete_last",
+              "args": []
+            },
+            {
+              "op": "assert",
+              "on": "calc",
+              "name": "current",
+              "expect": {
+                "kind": "eq",
+                "value": "12"
+              }
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "clear_entry",
+              "args": []
+            },
+            {
+              "op": "assert",
+              "on": "calc",
+              "name": "current",
+              "expect": {
+                "kind": "eq",
+                "value": "0"
+              }
+            }
+          ],
+          "status": "PASS",
+          "actual": "0",
+          "expected": {
+            "kind": "eq",
+            "value": "0"
+          },
+          "step": 8,
+          "ms": 0.594
+        },
+        {
+          "id": "O01",
+          "title": "Subtraction and division precedence with parentheses",
+          "category": "normal",
+          "rationale": "Standard arithmetic precedence gives 10 - 6/2 = 7, while parentheses force (10 - 6)/2 = 2.",
+          "target": "calculator-project/python/calculator.py",
+          "steps": [
+            {
+              "op": "new",
+              "class": "Calculator",
+              "as": "calc",
+              "args": []
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "input_number",
+              "args": [
+                "1"
+              ]
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "input_number",
+              "args": [
+                "0"
+              ]
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "input_operator",
+              "args": [
+                "-"
+              ]
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "input_number",
+              "args": [
+                "6"
+              ]
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "input_operator",
+              "args": [
+                "÷"
+              ]
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "input_number",
+              "args": [
+                "2"
+              ]
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "calculate",
+              "args": []
+            },
+            {
+              "op": "assert",
+              "on": "calc",
+              "name": "current",
+              "expect": {
+                "kind": "eq",
+                "value": "7"
+              }
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "clear_all",
+              "args": []
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "input_operator",
+              "args": [
+                "("
+              ]
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "input_number",
+              "args": [
+                "1"
+              ]
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "input_number",
+              "args": [
+                "0"
+              ]
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "input_operator",
+              "args": [
+                "-"
+              ]
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "input_number",
+              "args": [
+                "6"
+              ]
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "input_operator",
+              "args": [
+                ")"
+              ]
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "input_operator",
+              "args": [
+                "÷"
+              ]
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "input_number",
+              "args": [
+                "2"
+              ]
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "calculate",
+              "args": []
+            },
+            {
+              "op": "assert",
+              "on": "calc",
+              "name": "current",
+              "expect": {
+                "kind": "eq",
+                "value": "2"
+              }
+            }
+          ],
+          "status": "PASS",
+          "actual": "2",
+          "expected": {
+            "kind": "eq",
+            "value": "2"
+          },
+          "step": 20,
+          "ms": 3.893
+        },
+        {
+          "id": "O02",
+          "title": "Decimal input and fractional arithmetic",
+          "category": "normal",
+          "rationale": "1.5 + 2.25 equals 3.75 by ordinary decimal arithmetic.",
+          "target": "calculator-project/python/calculator.py",
+          "steps": [
+            {
+              "op": "new",
+              "class": "Calculator",
+              "as": "calc",
+              "args": []
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "input_number",
+              "args": [
+                "1"
+              ]
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "input_number",
+              "args": [
+                "."
+              ]
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "input_number",
+              "args": [
+                "5"
+              ]
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "input_operator",
+              "args": [
+                "+"
+              ]
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "input_number",
+              "args": [
+                "2"
+              ]
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "input_number",
+              "args": [
+                "."
+              ]
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "input_number",
+              "args": [
+                "2"
+              ]
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "input_number",
+              "args": [
+                "5"
+              ]
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "calculate",
+              "args": []
+            },
+            {
+              "op": "assert",
+              "on": "calc",
+              "name": "current",
+              "expect": {
+                "kind": "eq",
+                "value": "3.75"
+              }
+            }
+          ],
+          "status": "PASS",
+          "actual": "3.75",
+          "expected": {
+            "kind": "eq",
+            "value": "3.75"
+          },
+          "step": 11,
+          "ms": 0.694
+        },
+        {
+          "id": "O03",
+          "title": "Tangent in degree mode at 45 degrees",
+          "category": "normal",
+          "rationale": "tan(45°) = 1 exactly in degree mode.",
+          "target": "calculator-project/python/calculator.py",
+          "steps": [
+            {
+              "op": "new",
+              "class": "Calculator",
+              "as": "calc",
+              "args": []
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "input_function",
+              "args": [
+                "tan"
+              ]
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "input_number",
+              "args": [
+                "4"
+              ]
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "input_number",
+              "args": [
+                "5"
+              ]
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "input_operator",
+              "args": [
+                ")"
+              ]
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "calculate",
+              "args": []
+            },
+            {
+              "op": "assert",
+              "on": "calc",
+              "name": "current",
+              "expect": {
+                "kind": "approx",
+                "value": 1
+              }
+            }
+          ],
+          "status": "PASS",
+          "actual": "1",
+          "expected": {
+            "kind": "approx",
+            "value": 1
+          },
+          "step": 7,
+          "ms": 0.81
+        },
+        {
+          "id": "O04",
+          "title": "Tangent at 90 degrees is mathematically singular",
+          "category": "boundary",
+          "rationale": "tan(90°) is undefined; a calculator should display an error. Handling of floating-point tangent singularity may be ambiguous, so this is an assumption.",
+          "target": "calculator-project/python/calculator.py",
+          "steps": [
+            {
+              "op": "new",
+              "class": "Calculator",
+              "as": "calc",
+              "args": []
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "input_function",
+              "args": [
+                "tan"
+              ]
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "input_number",
+              "args": [
+                "9"
+              ]
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "input_number",
+              "args": [
+                "0"
+              ]
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "input_operator",
+              "args": [
+                ")"
+              ]
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "calculate",
+              "args": []
+            },
+            {
+              "op": "assert",
+              "on": "calc",
+              "name": "current",
+              "expect": {
+                "kind": "eq",
+                "value": "错误"
+              }
+            }
+          ],
+          "status": "FAIL",
+          "actual": "1.633124e+16",
+          "expected": {
+            "kind": "eq",
+            "value": "错误"
+          },
+          "step": 7,
+          "ms": 0.709
+        },
+        {
+          "id": "O05",
+          "title": "Logarithm of zero is invalid",
+          "category": "invalid",
+          "rationale": "log10(0) is undefined, so the calculator should display an error.",
+          "target": "calculator-project/python/calculator.py",
+          "steps": [
+            {
+              "op": "new",
+              "class": "Calculator",
+              "as": "calc",
+              "args": []
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "input_function",
+              "args": [
+                "log"
+              ]
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "input_number",
+              "args": [
+                "0"
+              ]
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "input_operator",
+              "args": [
+                ")"
+              ]
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "calculate",
+              "args": []
+            },
+            {
+              "op": "assert",
+              "on": "calc",
+              "name": "current",
+              "expect": {
+                "kind": "eq",
+                "value": "错误"
+              }
+            }
+          ],
+          "status": "PASS",
+          "actual": "错误",
+          "expected": {
+            "kind": "eq",
+            "value": "错误"
+          },
+          "step": 6,
+          "ms": 0.437
+        },
+        {
+          "id": "O06",
+          "title": "Natural logarithm of e equals one",
+          "category": "normal",
+          "rationale": "ln(e) = 1 by definition of the natural logarithm.",
+          "target": "calculator-project/python/calculator.py",
+          "steps": [
+            {
+              "op": "new",
+              "class": "Calculator",
+              "as": "calc",
+              "args": []
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "input_function",
+              "args": [
+                "ln"
+              ]
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "input_constant",
+              "args": [
+                "e"
+              ]
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "input_operator",
+              "args": [
+                ")"
+              ]
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "calculate",
+              "args": []
+            },
+            {
+              "op": "assert",
+              "on": "calc",
+              "name": "current",
+              "expect": {
+                "kind": "approx",
+                "value": 1
+              }
+            }
+          ],
+          "status": "PASS",
+          "actual": "1",
+          "expected": {
+            "kind": "approx",
+            "value": 1
+          },
+          "step": 6,
+          "ms": 0.642
+        },
+        {
+          "id": "O07",
+          "title": "Absolute value of a negative expression",
+          "category": "normal",
+          "rationale": "abs(3 - 8) = abs(-5) = 5.",
+          "target": "calculator-project/python/calculator.py",
+          "steps": [
+            {
+              "op": "new",
+              "class": "Calculator",
+              "as": "calc",
+              "args": []
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "input_function",
+              "args": [
+                "abs"
+              ]
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "input_number",
+              "args": [
+                "3"
+              ]
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "input_operator",
+              "args": [
+                "-"
+              ]
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "input_number",
+              "args": [
+                "8"
+              ]
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "input_operator",
+              "args": [
+                ")"
+              ]
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "calculate",
+              "args": []
+            },
+            {
+              "op": "assert",
+              "on": "calc",
+              "name": "current",
+              "expect": {
+                "kind": "eq",
+                "value": "5"
+              }
+            }
+          ],
+          "status": "PASS",
+          "actual": "5",
+          "expected": {
+            "kind": "eq",
+            "value": "5"
+          },
+          "step": 8,
+          "ms": 0.771
+        },
+        {
+          "id": "O08",
+          "title": "Factorial of zero and one",
+          "category": "boundary",
+          "rationale": "By convention 0! = 1 and 1! = 1.",
+          "target": "calculator-project/python/calculator.py",
+          "steps": [
+            {
+              "op": "new",
+              "class": "Calculator",
+              "as": "calc",
+              "args": []
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "input_function",
+              "args": [
+                "factorial"
+              ]
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "input_number",
+              "args": [
+                "0"
+              ]
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "input_operator",
+              "args": [
+                ")"
+              ]
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "calculate",
+              "args": []
+            },
+            {
+              "op": "assert",
+              "on": "calc",
+              "name": "current",
+              "expect": {
+                "kind": "eq",
+                "value": "1"
+              }
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "clear_all",
+              "args": []
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "input_function",
+              "args": [
+                "factorial"
+              ]
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "input_number",
+              "args": [
+                "1"
+              ]
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "input_operator",
+              "args": [
+                ")"
+              ]
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "calculate",
+              "args": []
+            },
+            {
+              "op": "assert",
+              "on": "calc",
+              "name": "current",
+              "expect": {
+                "kind": "eq",
+                "value": "1"
+              }
+            }
+          ],
+          "status": "PASS",
+          "actual": "1",
+          "expected": {
+            "kind": "eq",
+            "value": "1"
+          },
+          "step": 12,
+          "ms": 0.719
+        },
+        {
+          "id": "O09",
+          "title": "Factorial of non-integer is invalid",
+          "category": "invalid",
+          "rationale": "Factorial is defined here only for nonnegative integers, so 2.5! should display an error.",
+          "target": "calculator-project/python/calculator.py",
+          "steps": [
+            {
+              "op": "new",
+              "class": "Calculator",
+              "as": "calc",
+              "args": []
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "input_function",
+              "args": [
+                "factorial"
+              ]
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "input_number",
+              "args": [
+                "2"
+              ]
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "input_number",
+              "args": [
+                "."
+              ]
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "input_number",
+              "args": [
+                "5"
+              ]
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "input_operator",
+              "args": [
+                ")"
+              ]
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "calculate",
+              "args": []
+            },
+            {
+              "op": "assert",
+              "on": "calc",
+              "name": "current",
+              "expect": {
+                "kind": "eq",
+                "value": "错误"
+              }
+            }
+          ],
+          "status": "PASS",
+          "actual": "错误",
+          "expected": {
+            "kind": "eq",
+            "value": "错误"
+          },
+          "step": 8,
+          "ms": 0.848
+        },
+        {
+          "id": "O10",
+          "title": "Large result uses scientific notation",
+          "category": "boundary",
+          "rationale": "10^16 exceeds the 1e15 threshold and should be formatted in scientific notation containing e+.",
+          "target": "calculator-project/python/calculator.py",
+          "steps": [
+            {
+              "op": "new",
+              "class": "Calculator",
+              "as": "calc",
+              "args": []
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "input_number",
+              "args": [
+                "1"
+              ]
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "input_number",
+              "args": [
+                "0"
+              ]
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "input_operator",
+              "args": [
+                "^"
+              ]
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "input_number",
+              "args": [
+                "1"
+              ]
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "input_number",
+              "args": [
+                "6"
+              ]
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "calculate",
+              "args": []
+            },
+            {
+              "op": "assert",
+              "on": "calc",
+              "name": "current",
+              "expect": {
+                "kind": "contains",
+                "value": "e+"
+              }
+            }
+          ],
+          "status": "PASS",
+          "actual": "1.000000e+16",
+          "expected": {
+            "kind": "contains",
+            "value": "e+"
+          },
+          "step": 8,
+          "ms": 0.897
+        },
+        {
+          "id": "O11",
+          "title": "Small result uses scientific notation",
+          "category": "boundary",
+          "rationale": "1/1000000000000 = 1e-12 is below the 1e-10 threshold and should be formatted in scientific notation containing e-.",
+          "target": "calculator-project/python/calculator.py",
+          "steps": [
+            {
+              "op": "new",
+              "class": "Calculator",
+              "as": "calc",
+              "args": []
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "input_number",
+              "args": [
+                "1"
+              ]
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "input_operator",
+              "args": [
+                "÷"
+              ]
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "input_number",
+              "args": [
+                "1"
+              ]
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "input_number",
+              "args": [
+                "0"
+              ]
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "input_number",
+              "args": [
+                "0"
+              ]
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "input_number",
+              "args": [
+                "0"
+              ]
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "input_number",
+              "args": [
+                "0"
+              ]
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "input_number",
+              "args": [
+                "0"
+              ]
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "input_number",
+              "args": [
+                "0"
+              ]
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "input_number",
+              "args": [
+                "0"
+              ]
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "input_number",
+              "args": [
+                "0"
+              ]
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "input_number",
+              "args": [
+                "0"
+              ]
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "input_number",
+              "args": [
+                "0"
+              ]
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "input_number",
+              "args": [
+                "0"
+              ]
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "calculate",
+              "args": []
+            },
+            {
+              "op": "assert",
+              "on": "calc",
+              "name": "current",
+              "expect": {
+                "kind": "contains",
+                "value": "e-"
+              }
+            }
+          ],
+          "status": "PASS",
+          "actual": "1.000000e-11",
+          "expected": {
+            "kind": "contains",
+            "value": "e-"
+          },
+          "step": 17,
+          "ms": 1.244
+        },
+        {
+          "id": "O12",
+          "title": "Continuous calculation after result and mode toggle",
+          "category": "state",
+          "rationale": "After 2+3=5, continuing with ×4 gives 20; after toggling to radians, sin(π/2) = 1.",
+          "target": "calculator-project/python/calculator.py",
+          "steps": [
+            {
+              "op": "new",
+              "class": "Calculator",
+              "as": "calc",
+              "args": []
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "input_number",
+              "args": [
+                "2"
+              ]
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "input_operator",
+              "args": [
+                "+"
+              ]
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "input_number",
+              "args": [
+                "3"
+              ]
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "calculate",
+              "args": []
+            },
+            {
+              "op": "assert",
+              "on": "calc",
+              "name": "current",
+              "expect": {
+                "kind": "eq",
+                "value": "5"
+              }
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "input_operator",
+              "args": [
+                "×"
+              ]
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "input_number",
+              "args": [
+                "4"
+              ]
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "calculate",
+              "args": []
+            },
+            {
+              "op": "assert",
+              "on": "calc",
+              "name": "current",
+              "expect": {
+                "kind": "eq",
+                "value": "20"
+              }
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "toggle_mode",
+              "args": []
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "input_function",
+              "args": [
+                "sin"
+              ]
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "input_constant",
+              "args": [
+                "π"
+              ]
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "input_operator",
+              "args": [
+                "÷"
+              ]
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "input_number",
+              "args": [
+                "2"
+              ]
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "input_operator",
+              "args": [
+                ")"
+              ]
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "calculate",
+              "args": []
+            },
+            {
+              "op": "assert",
+              "on": "calc",
+              "name": "current",
+              "expect": {
+                "kind": "approx",
+                "value": 1
+              }
+            }
+          ],
+          "status": "FAIL",
+          "actual": "54",
+          "expected": {
+            "kind": "eq",
+            "value": "20"
+          },
+          "step": 10,
+          "ms": 1.468
+        }
+      ],
+      "trace": {
+        "calculator-project/python/calculator.py": [
+          1,
+          6,
+          7,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          20,
+          21,
+          25,
+          26,
+          27,
+          28,
+          30,
+          33,
+          34,
+          37,
+          38,
+          39,
+          41,
+          42,
+          43,
+          46,
+          47,
+          49,
+          50,
+          51,
+          54,
+          55,
+          56,
+          59,
+          60,
+          63,
+          64,
+          68,
+          71,
+          72,
+          75,
+          76,
+          77,
+          78,
+          79,
+          82,
+          83,
+          84,
+          87,
+          88,
+          89,
+          92,
+          95,
+          96,
+          99,
+          103,
+          104,
+          107,
+          108,
+          109,
+          110,
+          111,
+          112,
+          113,
+          114,
+          115,
+          118,
+          120,
+          121,
+          124,
+          125,
+          126,
+          127,
+          128,
+          130,
+          131,
+          132,
+          134,
+          135,
+          136,
+          137,
+          138,
+          139,
+          140,
+          141,
+          142,
+          143,
+          144,
+          145,
+          146,
+          147,
+          148,
+          150,
+          151,
+          155,
+          156,
+          157,
+          158,
+          159,
+          160,
+          164,
+          167,
+          169,
+          172,
+          173,
+          175,
+          179,
+          180,
+          181,
+          183,
+          184,
+          187,
+          188,
+          189,
+          190,
+          193,
+          194,
+          196,
+          198,
+          201,
+          202,
+          203,
+          204,
+          205,
+          206,
+          207,
+          210,
+          212,
+          213,
+          216,
+          217,
+          220,
+          221,
+          222,
+          223,
+          224,
+          225,
+          226,
+          227,
+          228,
+          230,
+          233,
+          234,
+          237,
+          238,
+          239,
+          240,
+          241,
+          242,
+          243,
+          244,
+          245,
+          246,
+          247,
+          248,
+          249
+        ]
+      },
+      "tools": [
+        {
+          "tool": "py-dsl-worker",
+          "count": 24,
+          "exit": 0,
+          "seconds": 0.108,
+          "error": null
+        }
+      ],
+      "metrics": {
+        "total": 24,
+        "passed": 22,
+        "failed": 2,
+        "errors": 0,
+        "executable": 24,
+        "trace_lines": 157,
+        "categories": 4,
+        "killed": 8,
+        "eligible": 10
+      },
+      "review_counts": {
+        "pass": 17,
+        "test_construction": 5,
+        "ambiguous_requirement": 1,
+        "candidate_defect": 1
+      },
+      "repair_map": [
+        {
+          "original_id": "I03",
+          "review_key": "R01",
+          "repair_status": "PASS"
+        },
+        {
+          "original_id": "I07",
+          "review_key": "R02",
+          "repair_status": "PASS"
+        },
+        {
+          "original_id": "I09",
+          "review_key": "R03",
+          "repair_status": "PASS"
+        },
+        {
+          "original_id": "I10",
+          "review_key": "R04",
+          "repair_status": "PASS"
+        },
+        {
+          "original_id": "I11",
+          "review_key": "R05",
+          "repair_status": "PASS"
+        }
+      ],
+      "mutants": [
+        {
+          "id": "M01",
+          "description": "degree conversion",
+          "status": "KILLED",
+          "witness": [
+            "I09",
+            "O03"
+          ],
+          "mutant_errors": []
+        },
+        {
+          "id": "M02",
+          "description": "sin rad mode ignored",
+          "status": "SURVIVED",
+          "witness": [],
+          "mutant_errors": []
+        },
+        {
+          "id": "M03",
+          "description": "power operator",
+          "status": "KILLED",
+          "witness": [
+            "I04",
+            "O10"
+          ],
+          "mutant_errors": []
+        },
+        {
+          "id": "M04",
+          "description": "factorial zero branch removed (equivalent)",
+          "status": "EXCLUDED",
+          "witness": []
+        },
+        {
+          "id": "M05",
+          "description": "factorial product",
+          "status": "KILLED",
+          "witness": [
+            "I07"
+          ],
+          "mutant_errors": []
+        },
+        {
+          "id": "M06",
+          "description": "delete behavior",
+          "status": "KILLED",
+          "witness": [
+            "I12"
+          ],
+          "mutant_errors": []
+        },
+        {
+          "id": "M07",
+          "description": "absolute value",
+          "status": "KILLED",
+          "witness": [
+            "O07"
+          ],
+          "mutant_errors": []
+        },
+        {
+          "id": "M08",
+          "description": "small value format",
+          "status": "KILLED",
+          "witness": [
+            "O10",
+            "O11"
+          ],
+          "mutant_errors": []
+        },
+        {
+          "id": "M09",
+          "description": "logarithm base",
+          "status": "SURVIVED",
+          "witness": [],
+          "mutant_errors": []
+        },
+        {
+          "id": "M10",
+          "description": "clear behavior",
+          "status": "KILLED",
+          "witness": [
+            "I01"
+          ],
+          "mutant_errors": []
+        },
+        {
+          "id": "M11",
+          "description": "factorial zero wrong",
+          "status": "KILLED",
+          "witness": [
+            "O08"
+          ],
+          "mutant_errors": []
+        }
+      ]
+    },
+    {
+      "strategy": "adaptive",
+      "cases": [
+        {
+          "id": "I01",
+          "title": "Initial display and clear-all reset state",
+          "category": "state",
+          "rationale": "A fresh calculator should show 0 with empty history; clear_all should restore that initial state after input.",
+          "target": "calculator-project/python/calculator.py",
+          "steps": [
+            {
+              "op": "new",
+              "class": "Calculator",
+              "as": "calc",
+              "args": []
+            },
+            {
+              "op": "assert",
+              "on": "calc",
+              "name": "current",
+              "expect": {
+                "kind": "eq",
+                "value": "0"
+              }
+            },
+            {
+              "op": "assert",
+              "on": "calc",
+              "name": "history",
+              "expect": {
+                "kind": "eq",
+                "value": ""
+              }
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "input_number",
+              "args": [
+                "7"
+              ]
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "input_operator",
+              "args": [
+                "+"
+              ]
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "input_number",
+              "args": [
+                "8"
+              ]
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "clear_all",
+              "args": []
+            },
+            {
+              "op": "assert",
+              "on": "calc",
+              "name": "current",
+              "expect": {
+                "kind": "eq",
+                "value": "0"
+              }
+            },
+            {
+              "op": "assert",
+              "on": "calc",
+              "name": "history",
+              "expect": {
+                "kind": "eq",
+                "value": ""
+              }
+            }
+          ],
+          "status": "PASS",
+          "actual": "",
+          "expected": {
+            "kind": "eq",
+            "value": ""
+          },
+          "step": 9,
+          "ms": 1.002
+        },
+        {
+          "id": "I02",
+          "title": "Arithmetic precedence with multiplication and addition",
+          "category": "normal",
+          "rationale": "Standard precedence requires 2 + 3 × 4 = 14, not 20.",
+          "target": "calculator-project/python/calculator.py",
+          "steps": [
+            {
+              "op": "new",
+              "class": "Calculator",
+              "as": "calc",
+              "args": []
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "input_number",
+              "args": [
+                "2"
+              ]
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "input_operator",
+              "args": [
+                "+"
+              ]
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "input_number",
+              "args": [
+                "3"
+              ]
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "input_operator",
+              "args": [
+                "×"
+              ]
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "input_number",
+              "args": [
+                "4"
+              ]
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "calculate",
+              "args": []
+            },
+            {
+              "op": "assert",
+              "on": "calc",
+              "name": "current",
+              "expect": {
+                "kind": "eq",
+                "value": "14"
+              }
+            }
+          ],
+          "status": "PASS",
+          "actual": "14",
+          "expected": {
+            "kind": "eq",
+            "value": "14"
+          },
+          "step": 8,
+          "ms": 2.797
+        },
+        {
+          "id": "I03",
+          "title": "Parentheses override precedence",
+          "category": "normal",
+          "rationale": "Parenthesized addition must be evaluated before multiplication: (2 + 3) × 4 = 20.",
+          "target": "calculator-project/python/calculator.py",
+          "steps": [
+            {
+              "op": "new",
+              "class": "Calculator",
+              "as": "calc",
+              "args": []
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "input_operator",
+              "args": [
+                "("
+              ]
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "input_number",
+              "args": [
+                "2"
+              ]
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "input_operator",
+              "args": [
+                "+"
+              ]
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "input_number",
+              "args": [
+                "3"
+              ]
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "input_operator",
+              "args": [
+                ")"
+              ]
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "input_operator",
+              "args": [
+                "×"
+              ]
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "input_number",
+              "args": [
+                "4"
+              ]
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "calculate",
+              "args": []
+            },
+            {
+              "op": "assert",
+              "on": "calc",
+              "name": "current",
+              "expect": {
+                "kind": "eq",
+                "value": "20"
+              }
+            }
+          ],
+          "status": "PASS",
+          "actual": "20",
+          "expected": {
+            "kind": "eq",
+            "value": "20"
+          },
+          "step": 10,
+          "ms": 1.026
+        },
+        {
+          "id": "I04",
+          "title": "Power operation and right-associative exponentiation",
+          "category": "boundary",
+          "rationale": "2^3^2 is conventionally right-associative and equals 2^(3^2)=512; this checks power precedence and associativity.",
+          "target": "calculator-project/python/calculator.py",
+          "steps": [
+            {
+              "op": "new",
+              "class": "Calculator",
+              "as": "calc",
+              "args": []
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "input_number",
+              "args": [
+                "2"
+              ]
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "input_operator",
+              "args": [
+                "^"
+              ]
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "input_number",
+              "args": [
+                "3"
+              ]
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "input_operator",
+              "args": [
+                "^"
+              ]
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "input_number",
+              "args": [
+                "2"
+              ]
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "calculate",
+              "args": []
+            },
+            {
+              "op": "assert",
+              "on": "calc",
+              "name": "current",
+              "expect": {
+                "kind": "eq",
+                "value": "512"
+              }
+            }
+          ],
+          "status": "PASS",
+          "actual": "512",
+          "expected": {
+            "kind": "eq",
+            "value": "512"
+          },
+          "step": 8,
+          "ms": 0.855
+        },
+        {
+          "id": "I05",
+          "title": "Division by zero displays error",
+          "category": "invalid",
+          "rationale": "Division by zero is undefined and should produce the calculator error display rather than a numeric result.",
+          "target": "calculator-project/python/calculator.py",
+          "steps": [
+            {
+              "op": "new",
+              "class": "Calculator",
+              "as": "calc",
+              "args": []
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "input_number",
+              "args": [
+                "1"
+              ]
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "input_operator",
+              "args": [
+                "÷"
+              ]
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "input_number",
+              "args": [
+                "0"
+              ]
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "calculate",
+              "args": []
+            },
+            {
+              "op": "assert",
+              "on": "calc",
+              "name": "current",
+              "expect": {
+                "kind": "eq",
+                "value": "错误"
+              }
+            }
+          ],
+          "status": "PASS",
+          "actual": "错误",
+          "expected": {
+            "kind": "eq",
+            "value": "错误"
+          },
+          "step": 6,
+          "ms": 0.631
+        },
+        {
+          "id": "I06",
+          "title": "Square root of negative number is invalid",
+          "category": "invalid",
+          "rationale": "The real square root of a negative number is undefined, so the calculator should display an error.",
+          "target": "calculator-project/python/calculator.py",
+          "steps": [
+            {
+              "op": "new",
+              "class": "Calculator",
+              "as": "calc",
+              "args": []
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "input_function",
+              "args": [
+                "sqrt"
+              ]
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "input_operator",
+              "args": [
+                "-"
+              ]
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "input_number",
+              "args": [
+                "4"
+              ]
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "input_operator",
+              "args": [
+                "]"
+              ]
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "calculate",
+              "args": []
+            },
+            {
+              "op": "assert",
+              "on": "calc",
+              "name": "current",
+              "expect": {
+                "kind": "eq",
+                "value": "错误"
+              }
+            }
+          ],
+          "status": "PASS",
+          "actual": "错误",
+          "expected": {
+            "kind": "eq",
+            "value": "错误"
+          },
+          "step": 7,
+          "ms": 0.58
+        },
+        {
+          "id": "I07",
+          "title": "Factorial of nonnegative integer",
+          "category": "normal",
+          "rationale": "5! = 120 by definition of factorial.",
+          "target": "calculator-project/python/calculator.py",
+          "steps": [
+            {
+              "op": "new",
+              "class": "Calculator",
+              "as": "calc",
+              "args": []
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "input_function",
+              "args": [
+                "factorial"
+              ]
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "input_number",
+              "args": [
+                "5"
+              ]
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "input_operator",
+              "args": [
+                ")"
+              ]
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "calculate",
+              "args": []
+            },
+            {
+              "op": "assert",
+              "on": "calc",
+              "name": "current",
+              "expect": {
+                "kind": "eq",
+                "value": "120"
+              }
+            }
+          ],
+          "status": "PASS",
+          "actual": "120",
+          "expected": {
+            "kind": "eq",
+            "value": "120"
+          },
+          "step": 6,
+          "ms": 0.66
+        },
+        {
+          "id": "I08",
+          "title": "Factorial of negative integer is invalid",
+          "category": "invalid",
+          "rationale": "Factorial is not defined for negative integers, so an error display is expected.",
+          "target": "calculator-project/python/calculator.py",
+          "steps": [
+            {
+              "op": "new",
+              "class": "Calculator",
+              "as": "calc",
+              "args": []
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "input_function",
+              "args": [
+                "factorial"
+              ]
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "input_operator",
+              "args": [
+                "-"
+              ]
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "input_number",
+              "args": [
+                "1"
+              ]
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "input_operator",
+              "args": [
+                "]"
+              ]
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "calculate",
+              "args": []
+            },
+            {
+              "op": "assert",
+              "on": "calc",
+              "name": "current",
+              "expect": {
+                "kind": "eq",
+                "value": "错误"
+              }
+            }
+          ],
+          "status": "PASS",
+          "actual": "错误",
+          "expected": {
+            "kind": "eq",
+            "value": "错误"
+          },
+          "step": 7,
+          "ms": 0.539
+        },
+        {
+          "id": "I09",
+          "title": "Sine in degree mode",
+          "category": "normal",
+          "rationale": "In DEG mode, sin(30°) = 0.5.",
+          "target": "calculator-project/python/calculator.py",
+          "steps": [
+            {
+              "op": "new",
+              "class": "Calculator",
+              "as": "calc",
+              "args": []
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "input_function",
+              "args": [
+                "sin"
+              ]
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "input_number",
+              "args": [
+                "3"
+              ]
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "input_number",
+              "args": [
+                "0"
+              ]
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "input_operator",
+              "args": [
+                ")"
+              ]
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "calculate",
+              "args": []
+            },
+            {
+              "op": "assert",
+              "on": "calc",
+              "name": "current",
+              "expect": {
+                "kind": "approx",
+                "value": 0.5
+              }
+            }
+          ],
+          "status": "PASS",
+          "actual": "0.5",
+          "expected": {
+            "kind": "approx",
+            "value": 0.5
+          },
+          "step": 7,
+          "ms": 0.85
+        },
+        {
+          "id": "I10",
+          "title": "Cosine in radian mode after toggle",
+          "category": "state",
+          "rationale": "After toggling from DEG to RAD, cos(π) = -1; this checks mode state affects evaluation.",
+          "target": "calculator-project/python/calculator.py",
+          "steps": [
+            {
+              "op": "new",
+              "class": "Calculator",
+              "as": "calc",
+              "args": []
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "toggle_mode",
+              "args": []
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "input_function",
+              "args": [
+                "cos"
+              ]
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "input_constant",
+              "args": [
+                "π"
+              ]
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "input_operator",
+              "args": [
+                ")"
+              ]
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "calculate",
+              "args": []
+            },
+            {
+              "op": "assert",
+              "on": "calc",
+              "name": "current",
+              "expect": {
+                "kind": "approx",
+                "value": -1
+              }
+            }
+          ],
+          "status": "PASS",
+          "actual": "-1",
+          "expected": {
+            "kind": "approx",
+            "value": -1
+          },
+          "step": 7,
+          "ms": 0.596
+        },
+        {
+          "id": "I11",
+          "title": "Logarithm and natural logarithm of one",
+          "category": "boundary",
+          "rationale": "log10(1) = 0 and ln(1) = 0 are exact boundary values for logarithmic functions.",
+          "target": "calculator-project/python/calculator.py",
+          "steps": [
+            {
+              "op": "new",
+              "class": "Calculator",
+              "as": "calc",
+              "args": []
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "input_function",
+              "args": [
+                "log"
+              ]
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "input_number",
+              "args": [
+                "1"
+              ]
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "input_operator",
+              "args": [
+                ")"
+              ]
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "calculate",
+              "args": []
+            },
+            {
+              "op": "assert",
+              "on": "calc",
+              "name": "current",
+              "expect": {
+                "kind": "eq",
+                "value": "0"
+              }
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "clear_all",
+              "args": []
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "input_function",
+              "args": [
+                "ln"
+              ]
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "input_number",
+              "args": [
+                "1"
+              ]
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "input_operator",
+              "args": [
+                ")"
+              ]
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "calculate",
+              "args": []
+            },
+            {
+              "op": "assert",
+              "on": "calc",
+              "name": "current",
+              "expect": {
+                "kind": "eq",
+                "value": "0"
+              }
+            }
+          ],
+          "status": "PASS",
+          "actual": "0",
+          "expected": {
+            "kind": "eq",
+            "value": "0"
+          },
+          "step": 12,
+          "ms": 0.675
+        },
+        {
+          "id": "I12",
+          "title": "Delete and clear-entry editing behavior",
+          "category": "state",
+          "rationale": "Delete should remove the last entered character, and clear_entry should reset only the current entry to 0 while preserving calculator usability.",
+          "target": "calculator-project/python/calculator.py",
+          "steps": [
+            {
+              "op": "new",
+              "class": "Calculator",
+              "as": "calc",
+              "args": []
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "input_number",
+              "args": [
+                "1"
+              ]
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "input_number",
+              "args": [
+                "2"
+              ]
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "input_number",
+              "args": [
+                "3"
+              ]
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "delete_last",
+              "args": []
+            },
+            {
+              "op": "assert",
+              "on": "calc",
+              "name": "current",
+              "expect": {
+                "kind": "eq",
+                "value": "12"
+              }
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "clear_entry",
+              "args": []
+            },
+            {
+              "op": "assert",
+              "on": "calc",
+              "name": "current",
+              "expect": {
+                "kind": "eq",
+                "value": "0"
+              }
+            }
+          ],
+          "status": "PASS",
+          "actual": "0",
+          "expected": {
+            "kind": "eq",
+            "value": "0"
+          },
+          "step": 8,
+          "ms": 0.433
+        },
+        {
+          "id": "A01",
+          "title": "Pure expression evaluates arithmetic precedence and parentheses",
+          "category": "normal",
+          "rationale": "Standard arithmetic precedence and parentheses require (2+3)*4 to equal 20; this is independent of implementation details.",
+          "target": "calculator-project/python/calculator.py",
+          "steps": [
+            {
+              "op": "new",
+              "class": "Calculator",
+              "as": "calc",
+              "args": []
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "evaluate_expression",
+              "args": [
+                "(2 + 3) * 4"
+              ],
+              "as": "result"
+            },
+            {
+              "op": "assert",
+              "on": "result",
+              "expect": {
+                "kind": "eq",
+                "value": 20
+              }
+            }
+          ],
+          "status": "PASS",
+          "actual": 20.0,
+          "expected": {
+            "kind": "eq",
+            "value": 20
+          },
+          "step": 3,
+          "ms": 0.59
+        },
+        {
+          "id": "A02",
+          "title": "Pure expression evaluates scientific functions and constants",
+          "category": "normal",
+          "rationale": "sqrt(9)=3 and abs(-4)=4, so their sum is 7 by mathematical definition.",
+          "target": "calculator-project/python/calculator.py",
+          "steps": [
+            {
+              "op": "new",
+              "class": "Calculator",
+              "as": "calc",
+              "args": []
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "evaluate_expression",
+              "args": [
+                "sqrt(9) + abs(-4)"
+              ],
+              "as": "result"
+            },
+            {
+              "op": "assert",
+              "on": "result",
+              "expect": {
+                "kind": "eq",
+                "value": 7
+              }
+            }
+          ],
+          "status": "PASS",
+          "actual": 7.0,
+          "expected": {
+            "kind": "eq",
+            "value": 7
+          },
+          "step": 3,
+          "ms": 0.709
+        },
+        {
+          "id": "A03",
+          "title": "Pure expression evaluates factorial and logarithm",
+          "category": "normal",
+          "rationale": "5! = 120 and log10(100) = 2, so the sum is 122.",
+          "target": "calculator-project/python/calculator.py",
+          "steps": [
+            {
+              "op": "new",
+              "class": "Calculator",
+              "as": "calc",
+              "args": []
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "evaluate_expression",
+              "args": [
+                "factorial(5) + log(100)"
+              ],
+              "as": "result"
+            },
+            {
+              "op": "assert",
+              "on": "result",
+              "expect": {
+                "kind": "eq",
+                "value": 122
+              }
+            }
+          ],
+          "status": "PASS",
+          "actual": 122.0,
+          "expected": {
+            "kind": "eq",
+            "value": 122
+          },
+          "step": 3,
+          "ms": 0.686
+        },
+        {
+          "id": "A04",
+          "title": "Pure expression evaluates sine in degree mode",
+          "category": "normal",
+          "rationale": "In degree mode sin(30°) = 0.5; the calculator starts in degree mode.",
+          "target": "calculator-project/python/calculator.py",
+          "steps": [
+            {
+              "op": "new",
+              "class": "Calculator",
+              "as": "calc",
+              "args": []
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "evaluate_expression",
+              "args": [
+                "sin(30)"
+              ],
+              "as": "result"
+            },
+            {
+              "op": "assert",
+              "on": "result",
+              "expect": {
+                "kind": "approx",
+                "value": 0.5
+              }
+            }
+          ],
+          "status": "PASS",
+          "actual": 0.49999999999999994,
+          "expected": {
+            "kind": "approx",
+            "value": 0.5
+          },
+          "step": 3,
+          "ms": 0.434
+        },
+        {
+          "id": "A05",
+          "title": "Pure expression evaluates cosine in radian mode",
+          "category": "state",
+          "rationale": "After toggling to radian mode, cos(π) = -1 mathematically.",
+          "target": "calculator-project/python/calculator.py",
+          "steps": [
+            {
+              "op": "new",
+              "class": "Calculator",
+              "as": "calc",
+              "args": []
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "toggle_mode",
+              "args": []
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "evaluate_expression",
+              "args": [
+                "cos(π)"
+              ],
+              "as": "result"
+            },
+            {
+              "op": "assert",
+              "on": "result",
+              "expect": {
+                "kind": "approx",
+                "value": -1
+              }
+            }
+          ],
+          "status": "PASS",
+          "actual": -1.0,
+          "expected": {
+            "kind": "approx",
+            "value": -1
+          },
+          "step": 4,
+          "ms": 0.399
+        },
+        {
+          "id": "A06",
+          "title": "Pure expression rejects invalid logarithm domain",
+          "category": "invalid",
+          "rationale": "log10(0) is undefined, so evaluate_expression should raise ValueError.",
+          "target": "calculator-project/python/calculator.py",
+          "steps": [
+            {
+              "op": "new",
+              "class": "Calculator",
+              "as": "calc",
+              "args": []
+            },
+            {
+              "op": "throws",
+              "on": "calc",
+              "name": "evaluate_expression",
+              "args": [
+                "log(0)"
+              ],
+              "error": "ValueError"
+            }
+          ],
+          "status": "PASS",
+          "actual": "ValueError",
+          "expected": {
+            "kind": "exception",
+            "value": "ValueError"
+          },
+          "step": 2,
+          "ms": 0.354
+        },
+        {
+          "id": "A07",
+          "title": "Pure expression rejects invalid factorial input",
+          "category": "invalid",
+          "rationale": "Factorial is defined only for nonnegative integers, so factorial(2.5) should raise ValueError.",
+          "target": "calculator-project/python/calculator.py",
+          "steps": [
+            {
+              "op": "new",
+              "class": "Calculator",
+              "as": "calc",
+              "args": []
+            },
+            {
+              "op": "throws",
+              "on": "calc",
+              "name": "evaluate_expression",
+              "args": [
+                "factorial(2.5)"
+              ],
+              "error": "ValueError"
+            }
+          ],
+          "status": "PASS",
+          "actual": "ValueError",
+          "expected": {
+            "kind": "exception",
+            "value": "ValueError"
+          },
+          "step": 2,
+          "ms": 0.386
+        },
+        {
+          "id": "A08",
+          "title": "Pure expression rejects malformed syntax",
+          "category": "invalid",
+          "rationale": "An incomplete expression such as '2 +' is syntactically invalid and should raise ValueError.",
+          "target": "calculator-project/python/calculator.py",
+          "steps": [
+            {
+              "op": "new",
+              "class": "Calculator",
+              "as": "calc",
+              "args": []
+            },
+            {
+              "op": "throws",
+              "on": "calc",
+              "name": "evaluate_expression",
+              "args": [
+                "2 +"
+              ],
+              "error": "ValueError"
+            }
+          ],
+          "status": "PASS",
+          "actual": "ValueError",
+          "expected": {
+            "kind": "exception",
+            "value": "ValueError"
+          },
+          "step": 2,
+          "ms": 0.336
+        },
+        {
+          "id": "A09",
+          "title": "Formatting large result above 1e15 uses scientific notation",
+          "category": "boundary",
+          "rationale": "The specified formatter uses scientific notation for magnitudes strictly above 1e15; 1e15 + 1 is above the boundary and should be formatted in scientific notation.",
+          "target": "calculator-project/python/calculator.py",
+          "steps": [
+            {
+              "op": "new",
+              "class": "Calculator",
+              "as": "calc",
+              "args": []
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "format_result",
+              "args": [
+                1000000000000001.0
+              ],
+              "as": "result"
+            },
+            {
+              "op": "assert",
+              "on": "result",
+              "expect": {
+                "kind": "contains",
+                "value": "e+"
+              }
+            }
+          ],
+          "status": "PASS",
+          "actual": "1.000000e+15",
+          "expected": {
+            "kind": "contains",
+            "value": "e+"
+          },
+          "step": 3,
+          "ms": 0.329
+        },
+        {
+          "id": "A10",
+          "title": "Formatting small nonzero result uses scientific notation",
+          "category": "boundary",
+          "rationale": "The specified formatter uses scientific notation for nonzero magnitudes below 1e-10; 1e-11 should therefore contain an exponent marker.",
+          "target": "calculator-project/python/calculator.py",
+          "steps": [
+            {
+              "op": "new",
+              "class": "Calculator",
+              "as": "calc",
+              "args": []
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "format_result",
+              "args": [
+                1e-11
+              ],
+              "as": "result"
+            },
+            {
+              "op": "assert",
+              "on": "result",
+              "expect": {
+                "kind": "contains",
+                "value": "e-"
+              }
+            }
+          ],
+          "status": "PASS",
+          "actual": "1.000000e-11",
+          "expected": {
+            "kind": "contains",
+            "value": "e-"
+          },
+          "step": 3,
+          "ms": 0.382
+        },
+        {
+          "id": "A11",
+          "title": "Formatting rounds long decimal results",
+          "category": "boundary",
+          "rationale": "The specified formatter rounds results with more than 10 decimal places to 10 places; 1.23456789012345 rounds to 1.2345678901.",
+          "target": "calculator-project/python/calculator.py",
+          "steps": [
+            {
+              "op": "new",
+              "class": "Calculator",
+              "as": "calc",
+              "args": []
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "format_result",
+              "args": [
+                1.23456789012345
+              ],
+              "as": "result"
+            },
+            {
+              "op": "assert",
+              "on": "result",
+              "expect": {
+                "kind": "eq",
+                "value": "1.2345678901"
+              }
+            }
+          ],
+          "status": "PASS",
+          "actual": "1.2345678901",
+          "expected": {
+            "kind": "eq",
+            "value": "1.2345678901"
+          },
+          "step": 3,
+          "ms": 0.692
+        },
+        {
+          "id": "A12",
+          "title": "Continuous calculation after result starts a new expression",
+          "category": "state",
+          "rationale": "After 2+3=5, entering ×4 should continue from the displayed result and produce 20.",
+          "target": "calculator-project/python/calculator.py",
+          "steps": [
+            {
+              "op": "new",
+              "class": "Calculator",
+              "as": "calc",
+              "args": []
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "input_number",
+              "args": [
+                "2"
+              ]
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "input_operator",
+              "args": [
+                "+"
+              ]
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "input_number",
+              "args": [
+                "3"
+              ]
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "calculate",
+              "args": []
+            },
+            {
+              "op": "assert",
+              "on": "calc",
+              "name": "current",
+              "expect": {
+                "kind": "eq",
+                "value": "5"
+              }
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "input_operator",
+              "args": [
+                "×"
+              ]
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "input_number",
+              "args": [
+                "4"
+              ]
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "calculate",
+              "args": []
+            },
+            {
+              "op": "assert",
+              "on": "calc",
+              "name": "current",
+              "expect": {
+                "kind": "eq",
+                "value": "20"
+              }
+            }
+          ],
+          "status": "FAIL",
+          "actual": "54",
+          "expected": {
+            "kind": "eq",
+            "value": "20"
+          },
+          "step": 10,
+          "ms": 0.686
+        }
+      ],
+      "trace": {
+        "calculator-project/python/calculator.py": [
+          1,
+          6,
+          7,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          20,
+          21,
+          25,
+          26,
+          27,
+          28,
+          30,
+          33,
+          34,
+          37,
+          38,
+          39,
+          41,
+          42,
+          43,
+          46,
+          47,
+          49,
+          50,
+          51,
+          54,
+          55,
+          56,
+          59,
+          60,
+          63,
+          64,
+          68,
+          71,
+          72,
+          75,
+          76,
+          77,
+          78,
+          79,
+          82,
+          83,
+          84,
+          87,
+          88,
+          89,
+          92,
+          95,
+          96,
+          99,
+          103,
+          104,
+          107,
+          108,
+          109,
+          110,
+          112,
+          113,
+          114,
+          115,
+          118,
+          120,
+          121,
+          124,
+          125,
+          126,
+          127,
+          128,
+          130,
+          131,
+          132,
+          134,
+          135,
+          136,
+          137,
+          138,
+          139,
+          140,
+          143,
+          144,
+          145,
+          146,
+          147,
+          148,
+          150,
+          151,
+          152,
+          154,
+          155,
+          156,
+          157,
+          158,
+          159,
+          160,
+          164,
+          167,
+          169,
+          172,
+          173,
+          175,
+          179,
+          180,
+          181,
+          183,
+          184,
+          187,
+          188,
+          189,
+          190,
+          193,
+          194,
+          196,
+          198,
+          201,
+          202,
+          203,
+          204,
+          205,
+          206,
+          207,
+          210,
+          212,
+          213,
+          216,
+          217,
+          220,
+          221,
+          222,
+          223,
+          224,
+          225,
+          227,
+          228,
+          233,
+          234,
+          237,
+          238,
+          239,
+          240,
+          241,
+          242,
+          243,
+          244,
+          245,
+          246,
+          247,
+          248,
+          249
+        ]
+      },
+      "tools": [
+        {
+          "tool": "py-dsl-worker",
+          "count": 24,
+          "exit": 0,
+          "seconds": 0.107,
+          "error": null
+        }
+      ],
+      "metrics": {
+        "total": 24,
+        "passed": 23,
+        "failed": 1,
+        "errors": 0,
+        "executable": 24,
+        "trace_lines": 154,
+        "categories": 4,
+        "killed": 8,
+        "eligible": 10
+      },
+      "review_counts": {
+        "pass": 17,
+        "test_construction": 6,
+        "candidate_defect": 1
+      },
+      "repair_map": [
+        {
+          "original_id": "I03",
+          "review_key": "R01",
+          "repair_status": "PASS"
+        },
+        {
+          "original_id": "I07",
+          "review_key": "R02",
+          "repair_status": "PASS"
+        },
+        {
+          "original_id": "I09",
+          "review_key": "R03",
+          "repair_status": "PASS"
+        },
+        {
+          "original_id": "I10",
+          "review_key": "R04",
+          "repair_status": "PASS"
+        },
+        {
+          "original_id": "I11",
+          "review_key": "R05",
+          "repair_status": "PASS"
+        },
+        {
+          "original_id": "A09",
+          "review_key": "R08",
+          "repair_status": "PASS"
+        }
+      ],
+      "mutants": [
+        {
+          "id": "M01",
+          "description": "degree conversion",
+          "status": "KILLED",
+          "witness": [
+            "I09",
+            "A04"
+          ],
+          "mutant_errors": []
+        },
+        {
+          "id": "M02",
+          "description": "sin rad mode ignored",
+          "status": "SURVIVED",
+          "witness": [],
+          "mutant_errors": []
+        },
+        {
+          "id": "M03",
+          "description": "power operator",
+          "status": "KILLED",
+          "witness": [
+            "I04"
+          ],
+          "mutant_errors": []
+        },
+        {
+          "id": "M04",
+          "description": "factorial zero branch removed (equivalent)",
+          "status": "EXCLUDED",
+          "witness": []
+        },
+        {
+          "id": "M05",
+          "description": "factorial product",
+          "status": "KILLED",
+          "witness": [
+            "I07",
+            "A03"
+          ],
+          "mutant_errors": []
+        },
+        {
+          "id": "M06",
+          "description": "delete behavior",
+          "status": "KILLED",
+          "witness": [
+            "I12"
+          ],
+          "mutant_errors": []
+        },
+        {
+          "id": "M07",
+          "description": "absolute value",
+          "status": "KILLED",
+          "witness": [
+            "A02"
+          ],
+          "mutant_errors": []
+        },
+        {
+          "id": "M08",
+          "description": "small value format",
+          "status": "KILLED",
+          "witness": [
+            "A09",
+            "A10"
+          ],
+          "mutant_errors": []
+        },
+        {
+          "id": "M09",
+          "description": "logarithm base",
+          "status": "KILLED",
+          "witness": [
+            "A03"
+          ],
+          "mutant_errors": []
+        },
+        {
+          "id": "M10",
+          "description": "clear behavior",
+          "status": "KILLED",
+          "witness": [
+            "I01"
+          ],
+          "mutant_errors": []
+        },
+        {
+          "id": "M11",
+          "description": "factorial zero wrong",
+          "status": "SURVIVED",
+          "witness": [],
+          "mutant_errors": []
+        }
+      ]
+    },
+    {
+      "strategy": "balanced",
+      "cases": [
+        {
+          "id": "I01",
+          "title": "Initial display and clear-all reset state",
+          "category": "state",
+          "rationale": "A fresh calculator should show 0 with empty history; clear_all should restore that initial state after input.",
+          "target": "calculator-project/python/calculator.py",
+          "steps": [
+            {
+              "op": "new",
+              "class": "Calculator",
+              "as": "calc",
+              "args": []
+            },
+            {
+              "op": "assert",
+              "on": "calc",
+              "name": "current",
+              "expect": {
+                "kind": "eq",
+                "value": "0"
+              }
+            },
+            {
+              "op": "assert",
+              "on": "calc",
+              "name": "history",
+              "expect": {
+                "kind": "eq",
+                "value": ""
+              }
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "input_number",
+              "args": [
+                "7"
+              ]
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "input_operator",
+              "args": [
+                "+"
+              ]
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "input_number",
+              "args": [
+                "8"
+              ]
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "clear_all",
+              "args": []
+            },
+            {
+              "op": "assert",
+              "on": "calc",
+              "name": "current",
+              "expect": {
+                "kind": "eq",
+                "value": "0"
+              }
+            },
+            {
+              "op": "assert",
+              "on": "calc",
+              "name": "history",
+              "expect": {
+                "kind": "eq",
+                "value": ""
+              }
+            }
+          ],
+          "status": "PASS",
+          "actual": "",
+          "expected": {
+            "kind": "eq",
+            "value": ""
+          },
+          "step": 9,
+          "ms": 0.854
+        },
+        {
+          "id": "I02",
+          "title": "Arithmetic precedence with multiplication and addition",
+          "category": "normal",
+          "rationale": "Standard precedence requires 2 + 3 × 4 = 14, not 20.",
+          "target": "calculator-project/python/calculator.py",
+          "steps": [
+            {
+              "op": "new",
+              "class": "Calculator",
+              "as": "calc",
+              "args": []
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "input_number",
+              "args": [
+                "2"
+              ]
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "input_operator",
+              "args": [
+                "+"
+              ]
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "input_number",
+              "args": [
+                "3"
+              ]
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "input_operator",
+              "args": [
+                "×"
+              ]
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "input_number",
+              "args": [
+                "4"
+              ]
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "calculate",
+              "args": []
+            },
+            {
+              "op": "assert",
+              "on": "calc",
+              "name": "current",
+              "expect": {
+                "kind": "eq",
+                "value": "14"
+              }
+            }
+          ],
+          "status": "PASS",
+          "actual": "14",
+          "expected": {
+            "kind": "eq",
+            "value": "14"
+          },
+          "step": 8,
+          "ms": 2.578
+        },
+        {
+          "id": "I03",
+          "title": "Parentheses override precedence",
+          "category": "normal",
+          "rationale": "Parenthesized addition must be evaluated before multiplication: (2 + 3) × 4 = 20.",
+          "target": "calculator-project/python/calculator.py",
+          "steps": [
+            {
+              "op": "new",
+              "class": "Calculator",
+              "as": "calc",
+              "args": []
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "input_operator",
+              "args": [
+                "("
+              ]
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "input_number",
+              "args": [
+                "2"
+              ]
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "input_operator",
+              "args": [
+                "+"
+              ]
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "input_number",
+              "args": [
+                "3"
+              ]
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "input_operator",
+              "args": [
+                ")"
+              ]
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "input_operator",
+              "args": [
+                "×"
+              ]
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "input_number",
+              "args": [
+                "4"
+              ]
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "calculate",
+              "args": []
+            },
+            {
+              "op": "assert",
+              "on": "calc",
+              "name": "current",
+              "expect": {
+                "kind": "eq",
+                "value": "20"
+              }
+            }
+          ],
+          "status": "PASS",
+          "actual": "20",
+          "expected": {
+            "kind": "eq",
+            "value": "20"
+          },
+          "step": 10,
+          "ms": 0.619
+        },
+        {
+          "id": "I04",
+          "title": "Power operation and right-associative exponentiation",
+          "category": "boundary",
+          "rationale": "2^3^2 is conventionally right-associative and equals 2^(3^2)=512; this checks power precedence and associativity.",
+          "target": "calculator-project/python/calculator.py",
+          "steps": [
+            {
+              "op": "new",
+              "class": "Calculator",
+              "as": "calc",
+              "args": []
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "input_number",
+              "args": [
+                "2"
+              ]
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "input_operator",
+              "args": [
+                "^"
+              ]
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "input_number",
+              "args": [
+                "3"
+              ]
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "input_operator",
+              "args": [
+                "^"
+              ]
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "input_number",
+              "args": [
+                "2"
+              ]
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "calculate",
+              "args": []
+            },
+            {
+              "op": "assert",
+              "on": "calc",
+              "name": "current",
+              "expect": {
+                "kind": "eq",
+                "value": "512"
+              }
+            }
+          ],
+          "status": "PASS",
+          "actual": "512",
+          "expected": {
+            "kind": "eq",
+            "value": "512"
+          },
+          "step": 8,
+          "ms": 0.552
+        },
+        {
+          "id": "I05",
+          "title": "Division by zero displays error",
+          "category": "invalid",
+          "rationale": "Division by zero is undefined and should produce the calculator error display rather than a numeric result.",
+          "target": "calculator-project/python/calculator.py",
+          "steps": [
+            {
+              "op": "new",
+              "class": "Calculator",
+              "as": "calc",
+              "args": []
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "input_number",
+              "args": [
+                "1"
+              ]
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "input_operator",
+              "args": [
+                "÷"
+              ]
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "input_number",
+              "args": [
+                "0"
+              ]
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "calculate",
+              "args": []
+            },
+            {
+              "op": "assert",
+              "on": "calc",
+              "name": "current",
+              "expect": {
+                "kind": "eq",
+                "value": "错误"
+              }
+            }
+          ],
+          "status": "PASS",
+          "actual": "错误",
+          "expected": {
+            "kind": "eq",
+            "value": "错误"
+          },
+          "step": 6,
+          "ms": 0.502
+        },
+        {
+          "id": "I06",
+          "title": "Square root of negative number is invalid",
+          "category": "invalid",
+          "rationale": "The real square root of a negative number is undefined, so the calculator should display an error.",
+          "target": "calculator-project/python/calculator.py",
+          "steps": [
+            {
+              "op": "new",
+              "class": "Calculator",
+              "as": "calc",
+              "args": []
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "input_function",
+              "args": [
+                "sqrt"
+              ]
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "input_operator",
+              "args": [
+                "-"
+              ]
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "input_number",
+              "args": [
+                "4"
+              ]
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "input_operator",
+              "args": [
+                "]"
+              ]
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "calculate",
+              "args": []
+            },
+            {
+              "op": "assert",
+              "on": "calc",
+              "name": "current",
+              "expect": {
+                "kind": "eq",
+                "value": "错误"
+              }
+            }
+          ],
+          "status": "PASS",
+          "actual": "错误",
+          "expected": {
+            "kind": "eq",
+            "value": "错误"
+          },
+          "step": 7,
+          "ms": 0.511
+        },
+        {
+          "id": "I07",
+          "title": "Factorial of nonnegative integer",
+          "category": "normal",
+          "rationale": "5! = 120 by definition of factorial.",
+          "target": "calculator-project/python/calculator.py",
+          "steps": [
+            {
+              "op": "new",
+              "class": "Calculator",
+              "as": "calc",
+              "args": []
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "input_function",
+              "args": [
+                "factorial"
+              ]
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "input_number",
+              "args": [
+                "5"
+              ]
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "input_operator",
+              "args": [
+                ")"
+              ]
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "calculate",
+              "args": []
+            },
+            {
+              "op": "assert",
+              "on": "calc",
+              "name": "current",
+              "expect": {
+                "kind": "eq",
+                "value": "120"
+              }
+            }
+          ],
+          "status": "PASS",
+          "actual": "120",
+          "expected": {
+            "kind": "eq",
+            "value": "120"
+          },
+          "step": 6,
+          "ms": 0.536
+        },
+        {
+          "id": "I08",
+          "title": "Factorial of negative integer is invalid",
+          "category": "invalid",
+          "rationale": "Factorial is not defined for negative integers, so an error display is expected.",
+          "target": "calculator-project/python/calculator.py",
+          "steps": [
+            {
+              "op": "new",
+              "class": "Calculator",
+              "as": "calc",
+              "args": []
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "input_function",
+              "args": [
+                "factorial"
+              ]
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "input_operator",
+              "args": [
+                "-"
+              ]
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "input_number",
+              "args": [
+                "1"
+              ]
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "input_operator",
+              "args": [
+                "]"
+              ]
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "calculate",
+              "args": []
+            },
+            {
+              "op": "assert",
+              "on": "calc",
+              "name": "current",
+              "expect": {
+                "kind": "eq",
+                "value": "错误"
+              }
+            }
+          ],
+          "status": "PASS",
+          "actual": "错误",
+          "expected": {
+            "kind": "eq",
+            "value": "错误"
+          },
+          "step": 7,
+          "ms": 0.516
+        },
+        {
+          "id": "I09",
+          "title": "Sine in degree mode",
+          "category": "normal",
+          "rationale": "In DEG mode, sin(30°) = 0.5.",
+          "target": "calculator-project/python/calculator.py",
+          "steps": [
+            {
+              "op": "new",
+              "class": "Calculator",
+              "as": "calc",
+              "args": []
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "input_function",
+              "args": [
+                "sin"
+              ]
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "input_number",
+              "args": [
+                "3"
+              ]
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "input_number",
+              "args": [
+                "0"
+              ]
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "input_operator",
+              "args": [
+                ")"
+              ]
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "calculate",
+              "args": []
+            },
+            {
+              "op": "assert",
+              "on": "calc",
+              "name": "current",
+              "expect": {
+                "kind": "approx",
+                "value": 0.5
+              }
+            }
+          ],
+          "status": "PASS",
+          "actual": "0.5",
+          "expected": {
+            "kind": "approx",
+            "value": 0.5
+          },
+          "step": 7,
+          "ms": 0.592
+        },
+        {
+          "id": "I10",
+          "title": "Cosine in radian mode after toggle",
+          "category": "state",
+          "rationale": "After toggling from DEG to RAD, cos(π) = -1; this checks mode state affects evaluation.",
+          "target": "calculator-project/python/calculator.py",
+          "steps": [
+            {
+              "op": "new",
+              "class": "Calculator",
+              "as": "calc",
+              "args": []
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "toggle_mode",
+              "args": []
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "input_function",
+              "args": [
+                "cos"
+              ]
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "input_constant",
+              "args": [
+                "π"
+              ]
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "input_operator",
+              "args": [
+                ")"
+              ]
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "calculate",
+              "args": []
+            },
+            {
+              "op": "assert",
+              "on": "calc",
+              "name": "current",
+              "expect": {
+                "kind": "approx",
+                "value": -1
+              }
+            }
+          ],
+          "status": "PASS",
+          "actual": "-1",
+          "expected": {
+            "kind": "approx",
+            "value": -1
+          },
+          "step": 7,
+          "ms": 0.571
+        },
+        {
+          "id": "I11",
+          "title": "Logarithm and natural logarithm of one",
+          "category": "boundary",
+          "rationale": "log10(1) = 0 and ln(1) = 0 are exact boundary values for logarithmic functions.",
+          "target": "calculator-project/python/calculator.py",
+          "steps": [
+            {
+              "op": "new",
+              "class": "Calculator",
+              "as": "calc",
+              "args": []
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "input_function",
+              "args": [
+                "log"
+              ]
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "input_number",
+              "args": [
+                "1"
+              ]
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "input_operator",
+              "args": [
+                ")"
+              ]
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "calculate",
+              "args": []
+            },
+            {
+              "op": "assert",
+              "on": "calc",
+              "name": "current",
+              "expect": {
+                "kind": "eq",
+                "value": "0"
+              }
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "clear_all",
+              "args": []
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "input_function",
+              "args": [
+                "ln"
+              ]
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "input_number",
+              "args": [
+                "1"
+              ]
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "input_operator",
+              "args": [
+                ")"
+              ]
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "calculate",
+              "args": []
+            },
+            {
+              "op": "assert",
+              "on": "calc",
+              "name": "current",
+              "expect": {
+                "kind": "eq",
+                "value": "0"
+              }
+            }
+          ],
+          "status": "PASS",
+          "actual": "0",
+          "expected": {
+            "kind": "eq",
+            "value": "0"
+          },
+          "step": 12,
+          "ms": 0.726
+        },
+        {
+          "id": "I12",
+          "title": "Delete and clear-entry editing behavior",
+          "category": "state",
+          "rationale": "Delete should remove the last entered character, and clear_entry should reset only the current entry to 0 while preserving calculator usability.",
+          "target": "calculator-project/python/calculator.py",
+          "steps": [
+            {
+              "op": "new",
+              "class": "Calculator",
+              "as": "calc",
+              "args": []
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "input_number",
+              "args": [
+                "1"
+              ]
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "input_number",
+              "args": [
+                "2"
+              ]
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "input_number",
+              "args": [
+                "3"
+              ]
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "delete_last",
+              "args": []
+            },
+            {
+              "op": "assert",
+              "on": "calc",
+              "name": "current",
+              "expect": {
+                "kind": "eq",
+                "value": "12"
+              }
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "clear_entry",
+              "args": []
+            },
+            {
+              "op": "assert",
+              "on": "calc",
+              "name": "current",
+              "expect": {
+                "kind": "eq",
+                "value": "0"
+              }
+            }
+          ],
+          "status": "PASS",
+          "actual": "0",
+          "expected": {
+            "kind": "eq",
+            "value": "0"
+          },
+          "step": 8,
+          "ms": 0.432
+        },
+        {
+          "id": "B01",
+          "title": "Pure expression arithmetic precedence and parentheses",
+          "category": "normal",
+          "rationale": "Standard arithmetic precedence gives 2+3*4=14 and parentheses force (2+3)*4=20.",
+          "target": "calculator-project/python/calculator.py",
+          "steps": [
+            {
+              "op": "new",
+              "class": "Calculator",
+              "as": "calc",
+              "args": []
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "evaluate_expression",
+              "args": [
+                "2 + 3 * 4"
+              ],
+              "as": "r1"
+            },
+            {
+              "op": "assert",
+              "on": "r1",
+              "expect": {
+                "kind": "eq",
+                "value": 14
+              }
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "evaluate_expression",
+              "args": [
+                "(2 + 3) * 4"
+              ],
+              "as": "r2"
+            },
+            {
+              "op": "assert",
+              "on": "r2",
+              "expect": {
+                "kind": "eq",
+                "value": 20
+              }
+            }
+          ],
+          "status": "PASS",
+          "actual": 20.0,
+          "expected": {
+            "kind": "eq",
+            "value": 20
+          },
+          "step": 5,
+          "ms": 0.747
+        },
+        {
+          "id": "B02",
+          "title": "Pure expression power precedence and right associativity",
+          "category": "boundary",
+          "rationale": "Exponentiation is right-associative and binds tighter than addition: 2^3^2=512 and 2+3^2=11.",
+          "target": "calculator-project/python/calculator.py",
+          "steps": [
+            {
+              "op": "new",
+              "class": "Calculator",
+              "as": "calc",
+              "args": []
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "evaluate_expression",
+              "args": [
+                "2 ^ 3 ^ 2"
+              ],
+              "as": "r1"
+            },
+            {
+              "op": "assert",
+              "on": "r1",
+              "expect": {
+                "kind": "eq",
+                "value": 512
+              }
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "evaluate_expression",
+              "args": [
+                "2 + 3 ^ 2"
+              ],
+              "as": "r2"
+            },
+            {
+              "op": "assert",
+              "on": "r2",
+              "expect": {
+                "kind": "eq",
+                "value": 11
+              }
+            }
+          ],
+          "status": "PASS",
+          "actual": 11.0,
+          "expected": {
+            "kind": "eq",
+            "value": 11
+          },
+          "step": 5,
+          "ms": 0.408
+        },
+        {
+          "id": "B03",
+          "title": "Pure expression scientific functions in degree mode",
+          "category": "normal",
+          "rationale": "In degree mode sin(30)=0.5, cos(60)=0.5, and tan(45)=1 by standard trigonometry.",
+          "target": "calculator-project/python/calculator.py",
+          "steps": [
+            {
+              "op": "new",
+              "class": "Calculator",
+              "as": "calc",
+              "args": []
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "evaluate_expression",
+              "args": [
+                "sin(30)"
+              ],
+              "as": "r1"
+            },
+            {
+              "op": "assert",
+              "on": "r1",
+              "expect": {
+                "kind": "approx",
+                "value": 0.5
+              }
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "evaluate_expression",
+              "args": [
+                "cos(60)"
+              ],
+              "as": "r2"
+            },
+            {
+              "op": "assert",
+              "on": "r2",
+              "expect": {
+                "kind": "approx",
+                "value": 0.5
+              }
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "evaluate_expression",
+              "args": [
+                "tan(45)"
+              ],
+              "as": "r3"
+            },
+            {
+              "op": "assert",
+              "on": "r3",
+              "expect": {
+                "kind": "approx",
+                "value": 1
+              }
+            }
+          ],
+          "status": "PASS",
+          "actual": 0.9999999999999999,
+          "expected": {
+            "kind": "approx",
+            "value": 1
+          },
+          "step": 7,
+          "ms": 1.667
+        },
+        {
+          "id": "B04",
+          "title": "Pure expression scientific functions in radian mode",
+          "category": "state",
+          "rationale": "After toggling to radians, sin(pi/2)=1 and cos(pi)=-1.",
+          "target": "calculator-project/python/calculator.py",
+          "steps": [
+            {
+              "op": "new",
+              "class": "Calculator",
+              "as": "calc",
+              "args": []
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "toggle_mode",
+              "args": []
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "evaluate_expression",
+              "args": [
+                "sin(π / 2)"
+              ],
+              "as": "r1"
+            },
+            {
+              "op": "assert",
+              "on": "r1",
+              "expect": {
+                "kind": "approx",
+                "value": 1
+              }
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "evaluate_expression",
+              "args": [
+                "cos(π)"
+              ],
+              "as": "r2"
+            },
+            {
+              "op": "assert",
+              "on": "r2",
+              "expect": {
+                "kind": "approx",
+                "value": -1
+              }
+            }
+          ],
+          "status": "PASS",
+          "actual": -1.0,
+          "expected": {
+            "kind": "approx",
+            "value": -1
+          },
+          "step": 6,
+          "ms": 0.504
+        },
+        {
+          "id": "B05",
+          "title": "Pure expression logarithms and square root",
+          "category": "normal",
+          "rationale": "log10(1000)=3, ln(e)=1, and sqrt(81)=9.",
+          "target": "calculator-project/python/calculator.py",
+          "steps": [
+            {
+              "op": "new",
+              "class": "Calculator",
+              "as": "calc",
+              "args": []
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "evaluate_expression",
+              "args": [
+                "log(1000)"
+              ],
+              "as": "r1"
+            },
+            {
+              "op": "assert",
+              "on": "r1",
+              "expect": {
+                "kind": "approx",
+                "value": 3
+              }
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "evaluate_expression",
+              "args": [
+                "ln(e)"
+              ],
+              "as": "r2"
+            },
+            {
+              "op": "assert",
+              "on": "r2",
+              "expect": {
+                "kind": "approx",
+                "value": 1
+              }
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "evaluate_expression",
+              "args": [
+                "sqrt(81)"
+              ],
+              "as": "r3"
+            },
+            {
+              "op": "assert",
+              "on": "r3",
+              "expect": {
+                "kind": "approx",
+                "value": 9
+              }
+            }
+          ],
+          "status": "PASS",
+          "actual": 9.0,
+          "expected": {
+            "kind": "approx",
+            "value": 9
+          },
+          "step": 7,
+          "ms": 0.625
+        },
+        {
+          "id": "B06",
+          "title": "Pure expression factorial and absolute value",
+          "category": "normal",
+          "rationale": "5! = 120 and abs(-7) = 7.",
+          "target": "calculator-project/python/calculator.py",
+          "steps": [
+            {
+              "op": "new",
+              "class": "Calculator",
+              "as": "calc",
+              "args": []
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "evaluate_expression",
+              "args": [
+                "factorial(5)"
+              ],
+              "as": "r1"
+            },
+            {
+              "op": "assert",
+              "on": "r1",
+              "expect": {
+                "kind": "eq",
+                "value": 120
+              }
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "evaluate_expression",
+              "args": [
+                "abs(-7)"
+              ],
+              "as": "r2"
+            },
+            {
+              "op": "assert",
+              "on": "r2",
+              "expect": {
+                "kind": "eq",
+                "value": 7
+              }
+            }
+          ],
+          "status": "PASS",
+          "actual": 7.0,
+          "expected": {
+            "kind": "eq",
+            "value": 7
+          },
+          "step": 5,
+          "ms": 0.536
+        },
+        {
+          "id": "B07",
+          "title": "Pure expression invalid domains raise errors",
+          "category": "invalid",
+          "rationale": "log(0), ln(-1), sqrt(-1), and factorial(2.5) are outside their real domains and should raise ValueError.",
+          "target": "calculator-project/python/calculator.py",
+          "steps": [
+            {
+              "op": "new",
+              "class": "Calculator",
+              "as": "calc",
+              "args": []
+            },
+            {
+              "op": "throws",
+              "on": "calc",
+              "name": "evaluate_expression",
+              "args": [
+                "log(0)"
+              ],
+              "error": "ValueError"
+            },
+            {
+              "op": "throws",
+              "on": "calc",
+              "name": "evaluate_expression",
+              "args": [
+                "ln(-1)"
+              ],
+              "error": "ValueError"
+            },
+            {
+              "op": "throws",
+              "on": "calc",
+              "name": "evaluate_expression",
+              "args": [
+                "sqrt(-1)"
+              ],
+              "error": "ValueError"
+            },
+            {
+              "op": "throws",
+              "on": "calc",
+              "name": "evaluate_expression",
+              "args": [
+                "factorial(2.5)"
+              ],
+              "error": "ValueError"
+            }
+          ],
+          "status": "PASS",
+          "actual": "ValueError",
+          "expected": {
+            "kind": "exception",
+            "value": "ValueError"
+          },
+          "step": 5,
+          "ms": 0.464
+        },
+        {
+          "id": "B08",
+          "title": "Pure expression constants and nested functions in RAD mode",
+          "category": "normal",
+          "rationale": "sqrt(abs(-16))=4 regardless of mode; sin(π/6)=0.5 only in RAD mode, so the calculator is switched to RAD before evaluating the trigonometric expression.",
+          "target": "calculator-project/python/calculator.py",
+          "steps": [
+            {
+              "op": "new",
+              "class": "Calculator",
+              "as": "calc",
+              "args": []
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "evaluate_expression",
+              "args": [
+                "sqrt(abs(-16))"
+              ],
+              "as": "r1"
+            },
+            {
+              "op": "assert",
+              "on": "r1",
+              "expect": {
+                "kind": "approx",
+                "value": 4
+              }
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "toggle_mode",
+              "args": []
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "evaluate_expression",
+              "args": [
+                "sin(π / 6)"
+              ],
+              "as": "r2"
+            },
+            {
+              "op": "assert",
+              "on": "r2",
+              "expect": {
+                "kind": "approx",
+                "value": 0.5
+              }
+            }
+          ],
+          "status": "PASS",
+          "actual": 0.49999999999999994,
+          "expected": {
+            "kind": "approx",
+            "value": 0.5
+          },
+          "step": 6,
+          "ms": 1.06
+        },
+        {
+          "id": "B09",
+          "title": "Formatting large and small numeric results at the scientific-notation boundary",
+          "category": "boundary",
+          "rationale": "Values strictly above 1e15 or strictly below 1e-10 use scientific notation; 1e15 itself is not above the threshold and may be shown as an integer; zero remains '0'.",
+          "target": "calculator-project/python/calculator.py",
+          "steps": [
+            {
+              "op": "new",
+              "class": "Calculator",
+              "as": "calc",
+              "args": []
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "format_result",
+              "args": [
+                1000000000000001.0
+              ],
+              "as": "large"
+            },
+            {
+              "op": "assert",
+              "on": "large",
+              "expect": {
+                "kind": "contains",
+                "value": "e+"
+              }
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "format_result",
+              "args": [
+                1e-11
+              ],
+              "as": "small"
+            },
+            {
+              "op": "assert",
+              "on": "small",
+              "expect": {
+                "kind": "contains",
+                "value": "e-"
+              }
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "format_result",
+              "args": [
+                0.0
+              ],
+              "as": "zero"
+            },
+            {
+              "op": "assert",
+              "on": "zero",
+              "expect": {
+                "kind": "eq",
+                "value": "0"
+              }
+            }
+          ],
+          "status": "PASS",
+          "actual": "0",
+          "expected": {
+            "kind": "eq",
+            "value": "0"
+          },
+          "step": 7,
+          "ms": 1.005
+        },
+        {
+          "id": "B10",
+          "title": "Continuous calculation after result and clear-entry state",
+          "category": "state",
+          "rationale": "After 2+3=5, continuing with ×4 should yield 20; clear_entry resets current to 0.",
+          "target": "calculator-project/python/calculator.py",
+          "steps": [
+            {
+              "op": "new",
+              "class": "Calculator",
+              "as": "calc",
+              "args": []
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "input_number",
+              "args": [
+                "2"
+              ]
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "input_operator",
+              "args": [
+                "+"
+              ]
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "input_number",
+              "args": [
+                "3"
+              ]
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "calculate",
+              "args": []
+            },
+            {
+              "op": "assert",
+              "on": "calc",
+              "name": "current",
+              "expect": {
+                "kind": "eq",
+                "value": "5"
+              }
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "input_operator",
+              "args": [
+                "×"
+              ]
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "input_number",
+              "args": [
+                "4"
+              ]
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "calculate",
+              "args": []
+            },
+            {
+              "op": "assert",
+              "on": "calc",
+              "name": "current",
+              "expect": {
+                "kind": "eq",
+                "value": "20"
+              }
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "clear_entry",
+              "args": []
+            },
+            {
+              "op": "assert",
+              "on": "calc",
+              "name": "current",
+              "expect": {
+                "kind": "eq",
+                "value": "0"
+              }
+            }
+          ],
+          "status": "FAIL",
+          "actual": "54",
+          "expected": {
+            "kind": "eq",
+            "value": "20"
+          },
+          "step": 10,
+          "ms": 2.246
+        },
+        {
+          "id": "B11",
+          "title": "Mode toggle affects subsequent trigonometric evaluation",
+          "category": "state",
+          "rationale": "sin(30) is 0.5 in degrees, about -0.9880316241 in radians, and 0.5 again after toggling back.",
+          "target": "calculator-project/python/calculator.py",
+          "steps": [
+            {
+              "op": "new",
+              "class": "Calculator",
+              "as": "calc",
+              "args": []
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "evaluate_expression",
+              "args": [
+                "sin(30)"
+              ],
+              "as": "deg"
+            },
+            {
+              "op": "assert",
+              "on": "deg",
+              "expect": {
+                "kind": "approx",
+                "value": 0.5
+              }
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "toggle_mode",
+              "args": []
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "evaluate_expression",
+              "args": [
+                "sin(30)"
+              ],
+              "as": "rad"
+            },
+            {
+              "op": "assert",
+              "on": "rad",
+              "expect": {
+                "kind": "approx",
+                "value": -0.9880316241
+              }
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "toggle_mode",
+              "args": []
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "evaluate_expression",
+              "args": [
+                "sin(30)"
+              ],
+              "as": "deg2"
+            },
+            {
+              "op": "assert",
+              "on": "deg2",
+              "expect": {
+                "kind": "approx",
+                "value": 0.5
+              }
+            }
+          ],
+          "status": "PASS",
+          "actual": 0.49999999999999994,
+          "expected": {
+            "kind": "approx",
+            "value": 0.5
+          },
+          "step": 9,
+          "ms": 0.672
+        },
+        {
+          "id": "B12",
+          "title": "Tangent singularity handling is ambiguous",
+          "category": "boundary",
+          "rationale": "tan(90) is mathematically undefined; the calculator may return a large finite value or an error, so only numeric type is asserted as an assumption.",
+          "target": "calculator-project/python/calculator.py",
+          "steps": [
+            {
+              "op": "new",
+              "class": "Calculator",
+              "as": "calc",
+              "args": []
+            },
+            {
+              "op": "call",
+              "on": "calc",
+              "name": "evaluate_expression",
+              "args": [
+                "tan(90)"
+              ],
+              "as": "r"
+            },
+            {
+              "op": "assert",
+              "on": "r",
+              "expect": {
+                "kind": "type",
+                "value": "number"
+              }
+            }
+          ],
+          "status": "FAIL",
+          "actual": 1.633123935319537e+16,
+          "expected": {
+            "kind": "type",
+            "value": "number"
+          },
+          "step": 3,
+          "ms": 0.545
+        }
+      ],
+      "trace": {
+        "calculator-project/python/calculator.py": [
+          1,
+          6,
+          7,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          20,
+          21,
+          25,
+          26,
+          27,
+          28,
+          30,
+          33,
+          34,
+          37,
+          38,
+          39,
+          41,
+          42,
+          43,
+          46,
+          47,
+          49,
+          50,
+          51,
+          54,
+          55,
+          56,
+          59,
+          60,
+          63,
+          64,
+          68,
+          71,
+          72,
+          75,
+          76,
+          77,
+          78,
+          79,
+          82,
+          83,
+          84,
+          87,
+          88,
+          89,
+          92,
+          95,
+          96,
+          99,
+          103,
+          104,
+          107,
+          108,
+          109,
+          110,
+          112,
+          113,
+          114,
+          115,
+          118,
+          120,
+          121,
+          124,
+          125,
+          126,
+          127,
+          128,
+          130,
+          131,
+          132,
+          134,
+          135,
+          136,
+          137,
+          138,
+          139,
+          140,
+          141,
+          142,
+          143,
+          144,
+          145,
+          146,
+          147,
+          148,
+          149,
+          150,
+          151,
+          152,
+          153,
+          154,
+          155,
+          156,
+          157,
+          158,
+          159,
+          160,
+          164,
+          167,
+          169,
+          172,
+          173,
+          175,
+          179,
+          180,
+          181,
+          183,
+          184,
+          187,
+          188,
+          189,
+          190,
+          193,
+          194,
+          196,
+          198,
+          201,
+          202,
+          203,
+          204,
+          205,
+          206,
+          207,
+          210,
+          212,
+          213,
+          216,
+          217,
+          220,
+          221,
+          222,
+          223,
+          224,
+          225,
+          227,
+          228,
+          233,
+          234,
+          237,
+          238,
+          239,
+          240,
+          241,
+          242,
+          243,
+          244,
+          245,
+          246,
+          247,
+          248,
+          249
+        ]
+      },
+      "tools": [
+        {
+          "tool": "py-dsl-worker",
+          "count": 24,
+          "exit": 0,
+          "seconds": 0.081,
+          "error": null
+        }
+      ],
+      "metrics": {
+        "total": 24,
+        "passed": 22,
+        "failed": 2,
+        "errors": 0,
+        "executable": 24,
+        "trace_lines": 158,
+        "categories": 4,
+        "killed": 9,
+        "eligible": 10
+      },
+      "review_counts": {
+        "pass": 15,
+        "test_construction": 7,
+        "candidate_defect": 1,
+        "ambiguous_requirement": 1
+      },
+      "repair_map": [
+        {
+          "original_id": "I03",
+          "review_key": "R01",
+          "repair_status": "PASS"
+        },
+        {
+          "original_id": "I07",
+          "review_key": "R02",
+          "repair_status": "PASS"
+        },
+        {
+          "original_id": "I09",
+          "review_key": "R03",
+          "repair_status": "PASS"
+        },
+        {
+          "original_id": "I10",
+          "review_key": "R04",
+          "repair_status": "PASS"
+        },
+        {
+          "original_id": "I11",
+          "review_key": "R05",
+          "repair_status": "PASS"
+        },
+        {
+          "original_id": "B08",
+          "review_key": "R10",
+          "repair_status": "PASS"
+        },
+        {
+          "original_id": "B09",
+          "review_key": "R11",
+          "repair_status": "PASS"
+        }
+      ],
+      "mutants": [
+        {
+          "id": "M01",
+          "description": "degree conversion",
+          "status": "KILLED",
+          "witness": [
+            "I09",
+            "B03",
+            "B11"
+          ],
+          "mutant_errors": []
+        },
+        {
+          "id": "M02",
+          "description": "sin rad mode ignored",
+          "status": "KILLED",
+          "witness": [
+            "B04",
+            "B08",
+            "B11"
+          ],
+          "mutant_errors": []
+        },
+        {
+          "id": "M03",
+          "description": "power operator",
+          "status": "KILLED",
+          "witness": [
+            "I04",
+            "B02"
+          ],
+          "mutant_errors": []
+        },
+        {
+          "id": "M04",
+          "description": "factorial zero branch removed (equivalent)",
+          "status": "EXCLUDED",
+          "witness": []
+        },
+        {
+          "id": "M05",
+          "description": "factorial product",
+          "status": "KILLED",
+          "witness": [
+            "I07",
+            "B06"
+          ],
+          "mutant_errors": []
+        },
+        {
+          "id": "M06",
+          "description": "delete behavior",
+          "status": "KILLED",
+          "witness": [
+            "I12"
+          ],
+          "mutant_errors": []
+        },
+        {
+          "id": "M07",
+          "description": "absolute value",
+          "status": "KILLED",
+          "witness": [
+            "B06"
+          ],
+          "mutant_errors": [
+            "B08"
+          ]
+        },
+        {
+          "id": "M08",
+          "description": "small value format",
+          "status": "KILLED",
+          "witness": [
+            "B09"
+          ],
+          "mutant_errors": []
+        },
+        {
+          "id": "M09",
+          "description": "logarithm base",
+          "status": "KILLED",
+          "witness": [
+            "B05"
+          ],
+          "mutant_errors": []
+        },
+        {
+          "id": "M10",
+          "description": "clear behavior",
+          "status": "KILLED",
+          "witness": [
+            "I01"
+          ],
+          "mutant_errors": []
+        },
+        {
+          "id": "M11",
+          "description": "factorial zero wrong",
+          "status": "SURVIVED",
+          "witness": [],
+          "mutant_errors": []
+        }
+      ]
+    }
+  ],
+  "note": "Post-hoc repair experiment, same count 24 per arm. Reviewer replacements, not original comparison; no mutant feedback given to reviewer. Remaining ambiguous cases not confirmed bugs."
+}

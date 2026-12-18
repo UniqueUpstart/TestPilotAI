@@ -1,0 +1,1349 @@
+{
+  "reviews": [
+    {
+      "key": "R01",
+      "occurrences": [
+        "oneshot/I03",
+        "adaptive/I03",
+        "balanced/I03"
+      ],
+      "original_id": "I03",
+      "classification": "test_construction",
+      "reason": "The closing-parenthesis step passes \"]\" instead of \")\", so the expression becomes \"(2 + 3] × 4\" and the calculator correctly reports an error. The intended semantics (parentheses override precedence) are valid; only the delimiter is wrong.",
+      "repair": {
+        "title": "Parentheses override precedence",
+        "category": "normal",
+        "rationale": "Parenthesized addition must be evaluated before multiplication: (2 + 3) × 4 = 20.",
+        "target": "calculator-project/python/calculator.py",
+        "steps": [
+          {
+            "op": "new",
+            "class": "Calculator",
+            "as": "calc",
+            "args": []
+          },
+          {
+            "op": "call",
+            "on": "calc",
+            "name": "input_operator",
+            "args": [
+              "("
+            ]
+          },
+          {
+            "op": "call",
+            "on": "calc",
+            "name": "input_number",
+            "args": [
+              "2"
+            ]
+          },
+          {
+            "op": "call",
+            "on": "calc",
+            "name": "input_operator",
+            "args": [
+              "+"
+            ]
+          },
+          {
+            "op": "call",
+            "on": "calc",
+            "name": "input_number",
+            "args": [
+              "3"
+            ]
+          },
+          {
+            "op": "call",
+            "on": "calc",
+            "name": "input_operator",
+            "args": [
+              ")"
+            ]
+          },
+          {
+            "op": "call",
+            "on": "calc",
+            "name": "input_operator",
+            "args": [
+              "×"
+            ]
+          },
+          {
+            "op": "call",
+            "on": "calc",
+            "name": "input_number",
+            "args": [
+              "4"
+            ]
+          },
+          {
+            "op": "call",
+            "on": "calc",
+            "name": "calculate",
+            "args": []
+          },
+          {
+            "op": "assert",
+            "on": "calc",
+            "name": "current",
+            "expect": {
+              "kind": "eq",
+              "value": "20"
+            }
+          }
+        ],
+        "id": "R01C01",
+        "status": "PASS",
+        "actual": "20",
+        "expected": {
+          "kind": "eq",
+          "value": "20"
+        },
+        "step": 10,
+        "ms": 3.251
+      }
+    },
+    {
+      "key": "R02",
+      "occurrences": [
+        "oneshot/I07",
+        "adaptive/I07",
+        "balanced/I07"
+      ],
+      "original_id": "I07",
+      "classification": "test_construction",
+      "reason": "The closing-parenthesis step passes \"]\" instead of \")\", producing \"factorial(5]\" which is a malformed expression; the error is expected from the bad delimiter, not a factorial defect.",
+      "repair": {
+        "title": "Factorial of nonnegative integer",
+        "category": "normal",
+        "rationale": "5! = 120 by definition of factorial.",
+        "target": "calculator-project/python/calculator.py",
+        "steps": [
+          {
+            "op": "new",
+            "class": "Calculator",
+            "as": "calc",
+            "args": []
+          },
+          {
+            "op": "call",
+            "on": "calc",
+            "name": "input_function",
+            "args": [
+              "factorial"
+            ]
+          },
+          {
+            "op": "call",
+            "on": "calc",
+            "name": "input_number",
+            "args": [
+              "5"
+            ]
+          },
+          {
+            "op": "call",
+            "on": "calc",
+            "name": "input_operator",
+            "args": [
+              ")"
+            ]
+          },
+          {
+            "op": "call",
+            "on": "calc",
+            "name": "calculate",
+            "args": []
+          },
+          {
+            "op": "assert",
+            "on": "calc",
+            "name": "current",
+            "expect": {
+              "kind": "eq",
+              "value": "120"
+            }
+          }
+        ],
+        "id": "R02C01",
+        "status": "PASS",
+        "actual": "120",
+        "expected": {
+          "kind": "eq",
+          "value": "120"
+        },
+        "step": 6,
+        "ms": 3.633
+      }
+    },
+    {
+      "key": "R03",
+      "occurrences": [
+        "oneshot/I09",
+        "adaptive/I09",
+        "balanced/I09"
+      ],
+      "original_id": "I09",
+      "classification": "test_construction",
+      "reason": "The closing-parenthesis step passes \"]\" instead of \")\", producing \"sin(30]\" which is malformed; the error does not reflect sine behavior.",
+      "repair": {
+        "title": "Sine in degree mode",
+        "category": "normal",
+        "rationale": "In DEG mode, sin(30°) = 0.5.",
+        "target": "calculator-project/python/calculator.py",
+        "steps": [
+          {
+            "op": "new",
+            "class": "Calculator",
+            "as": "calc",
+            "args": []
+          },
+          {
+            "op": "call",
+            "on": "calc",
+            "name": "input_function",
+            "args": [
+              "sin"
+            ]
+          },
+          {
+            "op": "call",
+            "on": "calc",
+            "name": "input_number",
+            "args": [
+              "3"
+            ]
+          },
+          {
+            "op": "call",
+            "on": "calc",
+            "name": "input_number",
+            "args": [
+              "0"
+            ]
+          },
+          {
+            "op": "call",
+            "on": "calc",
+            "name": "input_operator",
+            "args": [
+              ")"
+            ]
+          },
+          {
+            "op": "call",
+            "on": "calc",
+            "name": "calculate",
+            "args": []
+          },
+          {
+            "op": "assert",
+            "on": "calc",
+            "name": "current",
+            "expect": {
+              "kind": "approx",
+              "value": 0.5
+            }
+          }
+        ],
+        "id": "R03C01",
+        "status": "PASS",
+        "actual": "0.5",
+        "expected": {
+          "kind": "approx",
+          "value": 0.5
+        },
+        "step": 7,
+        "ms": 3.064
+      }
+    },
+    {
+      "key": "R04",
+      "occurrences": [
+        "oneshot/I10",
+        "adaptive/I10",
+        "balanced/I10"
+      ],
+      "original_id": "I10",
+      "classification": "test_construction",
+      "reason": "The closing-parenthesis step passes \"]\" instead of \")\", producing \"cos(π]\" which is malformed; the error is caused by the wrong delimiter, not by mode handling.",
+      "repair": {
+        "title": "Cosine in radian mode after toggle",
+        "category": "state",
+        "rationale": "After toggling from DEG to RAD, cos(π) = -1; this checks mode state affects evaluation.",
+        "target": "calculator-project/python/calculator.py",
+        "steps": [
+          {
+            "op": "new",
+            "class": "Calculator",
+            "as": "calc",
+            "args": []
+          },
+          {
+            "op": "call",
+            "on": "calc",
+            "name": "toggle_mode",
+            "args": []
+          },
+          {
+            "op": "call",
+            "on": "calc",
+            "name": "input_function",
+            "args": [
+              "cos"
+            ]
+          },
+          {
+            "op": "call",
+            "on": "calc",
+            "name": "input_constant",
+            "args": [
+              "π"
+            ]
+          },
+          {
+            "op": "call",
+            "on": "calc",
+            "name": "input_operator",
+            "args": [
+              ")"
+            ]
+          },
+          {
+            "op": "call",
+            "on": "calc",
+            "name": "calculate",
+            "args": []
+          },
+          {
+            "op": "assert",
+            "on": "calc",
+            "name": "current",
+            "expect": {
+              "kind": "approx",
+              "value": -1
+            }
+          }
+        ],
+        "id": "R04C01",
+        "status": "PASS",
+        "actual": "-1",
+        "expected": {
+          "kind": "approx",
+          "value": -1
+        },
+        "step": 7,
+        "ms": 3.16
+      }
+    },
+    {
+      "key": "R05",
+      "occurrences": [
+        "oneshot/I11",
+        "adaptive/I11",
+        "balanced/I11"
+      ],
+      "original_id": "I11",
+      "classification": "test_construction",
+      "reason": "Both closing-parenthesis steps pass \"]\" instead of \")\", producing \"log(1]\" and \"ln(1]\" which are malformed; the errors are delimiter artifacts, not logarithm defects.",
+      "repair": {
+        "title": "Logarithm and natural logarithm of one",
+        "category": "boundary",
+        "rationale": "log10(1) = 0 and ln(1) = 0 are exact boundary values for logarithmic functions.",
+        "target": "calculator-project/python/calculator.py",
+        "steps": [
+          {
+            "op": "new",
+            "class": "Calculator",
+            "as": "calc",
+            "args": []
+          },
+          {
+            "op": "call",
+            "on": "calc",
+            "name": "input_function",
+            "args": [
+              "log"
+            ]
+          },
+          {
+            "op": "call",
+            "on": "calc",
+            "name": "input_number",
+            "args": [
+              "1"
+            ]
+          },
+          {
+            "op": "call",
+            "on": "calc",
+            "name": "input_operator",
+            "args": [
+              ")"
+            ]
+          },
+          {
+            "op": "call",
+            "on": "calc",
+            "name": "calculate",
+            "args": []
+          },
+          {
+            "op": "assert",
+            "on": "calc",
+            "name": "current",
+            "expect": {
+              "kind": "eq",
+              "value": "0"
+            }
+          },
+          {
+            "op": "call",
+            "on": "calc",
+            "name": "clear_all",
+            "args": []
+          },
+          {
+            "op": "call",
+            "on": "calc",
+            "name": "input_function",
+            "args": [
+              "ln"
+            ]
+          },
+          {
+            "op": "call",
+            "on": "calc",
+            "name": "input_number",
+            "args": [
+              "1"
+            ]
+          },
+          {
+            "op": "call",
+            "on": "calc",
+            "name": "input_operator",
+            "args": [
+              ")"
+            ]
+          },
+          {
+            "op": "call",
+            "on": "calc",
+            "name": "calculate",
+            "args": []
+          },
+          {
+            "op": "assert",
+            "on": "calc",
+            "name": "current",
+            "expect": {
+              "kind": "eq",
+              "value": "0"
+            }
+          }
+        ],
+        "id": "R05C01",
+        "status": "PASS",
+        "actual": "0",
+        "expected": {
+          "kind": "eq",
+          "value": "0"
+        },
+        "step": 12,
+        "ms": 3.86
+      }
+    },
+    {
+      "key": "R06",
+      "occurrences": [
+        "oneshot/O04"
+      ],
+      "original_id": "O04",
+      "classification": "ambiguous_requirement",
+      "reason": "tan(90°) is mathematically undefined, but the task explicitly notes tangent singularity handling may be ambiguous. The implementation converts 90° to radians and calls math.tan, yielding a large finite value (1.633124e+16) rather than an error. Whether a calculator must detect exact singularities or may return the floating-point approximation is not specified, so the expected '错误' cannot be enforced as a definite oracle.",
+      "repair": null
+    },
+    {
+      "key": "R07",
+      "occurrences": [
+        "oneshot/O12"
+      ],
+      "original_id": "O12",
+      "classification": "candidate_defect",
+      "reason": "After 2+3=5, the calculator sets is_new_calculation=True. Pressing × then 4 should continue from the displayed result (5 × 4 = 20), but input_operator with is_new_calculation=True overwrites history with current + operator while leaving current as '5', and the subsequent input_number appends '4' to current, producing '54' instead of '5 × 4'. This is a genuine continuous-operation state defect, not a test artifact.",
+      "repair": null
+    },
+    {
+      "key": "R08",
+      "occurrences": [
+        "adaptive/A09"
+      ],
+      "original_id": "A09",
+      "classification": "test_construction",
+      "reason": "The rationale misstates the specified boundary: the formatter uses scientific notation only when abs(result) > 1e15, so exactly 1e15 is not in scientific notation and '1000000000000000' is the correct output. The test's expectation contradicts the stated specification. A corrected boundary case should use a value strictly above 1e15.",
+      "repair": {
+        "title": "Formatting large result above 1e15 uses scientific notation",
+        "category": "boundary",
+        "rationale": "The specified formatter uses scientific notation for magnitudes strictly above 1e15; 1e15 + 1 is above the boundary and should be formatted in scientific notation.",
+        "target": "calculator-project/python/calculator.py",
+        "steps": [
+          {
+            "op": "new",
+            "class": "Calculator",
+            "as": "calc",
+            "args": []
+          },
+          {
+            "op": "call",
+            "on": "calc",
+            "name": "format_result",
+            "args": [
+              1000000000000001.0
+            ],
+            "as": "result"
+          },
+          {
+            "op": "assert",
+            "on": "result",
+            "expect": {
+              "kind": "contains",
+              "value": "e+"
+            }
+          }
+        ],
+        "id": "R08C01",
+        "status": "PASS",
+        "actual": "1.000000e+15",
+        "expected": {
+          "kind": "contains",
+          "value": "e+"
+        },
+        "step": 3,
+        "ms": 0.887
+      }
+    },
+    {
+      "key": "R09",
+      "occurrences": [
+        "adaptive/A12"
+      ],
+      "original_id": "A12",
+      "classification": "candidate_defect",
+      "reason": "After 2+3=5, the calculator sets is_new_calculation=True and leaves current='5'. input_operator('×') then takes the is_new_calculation branch and sets history='5 × ' while leaving current='5'; input_number('4') appends to current, producing '54', so calculate() yields 54 instead of 20. The intended continuous-calculation behavior (operator after a result continues from the displayed result) is a reasonable user-facing expectation, so this is a genuine state-handling defect rather than a test error.",
+      "repair": null
+    },
+    {
+      "key": "R10",
+      "occurrences": [
+        "balanced/B08"
+      ],
+      "original_id": "B08",
+      "classification": "test_construction",
+      "reason": "The case asserts sin(π / 6) ≈ 0.5 while the calculator is in its default DEG mode. In degree mode sin(π/6) means sin(0.5236°) ≈ 0.009138, which is exactly the observed value; the expectation 0.5 is only correct in RAD mode. The first assertion sqrt(abs(-16))=4 is fine. The intended semantics (sin of π/6 radians = 0.5) require toggling to RAD mode before evaluating.",
+      "repair": {
+        "title": "Pure expression constants and nested functions in RAD mode",
+        "category": "normal",
+        "rationale": "sqrt(abs(-16))=4 regardless of mode; sin(π/6)=0.5 only in RAD mode, so the calculator is switched to RAD before evaluating the trigonometric expression.",
+        "target": "calculator-project/python/calculator.py",
+        "steps": [
+          {
+            "op": "new",
+            "class": "Calculator",
+            "as": "calc",
+            "args": []
+          },
+          {
+            "op": "call",
+            "on": "calc",
+            "name": "evaluate_expression",
+            "args": [
+              "sqrt(abs(-16))"
+            ],
+            "as": "r1"
+          },
+          {
+            "op": "assert",
+            "on": "r1",
+            "expect": {
+              "kind": "approx",
+              "value": 4
+            }
+          },
+          {
+            "op": "call",
+            "on": "calc",
+            "name": "toggle_mode",
+            "args": []
+          },
+          {
+            "op": "call",
+            "on": "calc",
+            "name": "evaluate_expression",
+            "args": [
+              "sin(π / 6)"
+            ],
+            "as": "r2"
+          },
+          {
+            "op": "assert",
+            "on": "r2",
+            "expect": {
+              "kind": "approx",
+              "value": 0.5
+            }
+          }
+        ],
+        "id": "R10C01",
+        "status": "PASS",
+        "actual": 0.49999999999999994,
+        "expected": {
+          "kind": "approx",
+          "value": 0.5
+        },
+        "step": 6,
+        "ms": 3.233
+      }
+    },
+    {
+      "key": "R11",
+      "occurrences": [
+        "balanced/B09"
+      ],
+      "original_id": "B09",
+      "classification": "test_construction",
+      "reason": "The case asserts that format_result(1e15) contains 'e+', but the stated rule is scientific notation for values strictly greater than 1e15 (abs(result) > 1e15). 1e15 is exactly on the boundary and is legitimately formatted as the integer '1000000000000000'. The small-value and zero assertions are consistent with the rule. The intended boundary test should use a value strictly above 1e15.",
+      "repair": {
+        "title": "Formatting large and small numeric results at the scientific-notation boundary",
+        "category": "boundary",
+        "rationale": "Values strictly above 1e15 or strictly below 1e-10 use scientific notation; 1e15 itself is not above the threshold and may be shown as an integer; zero remains '0'.",
+        "target": "calculator-project/python/calculator.py",
+        "steps": [
+          {
+            "op": "new",
+            "class": "Calculator",
+            "as": "calc",
+            "args": []
+          },
+          {
+            "op": "call",
+            "on": "calc",
+            "name": "format_result",
+            "args": [
+              1000000000000001.0
+            ],
+            "as": "large"
+          },
+          {
+            "op": "assert",
+            "on": "large",
+            "expect": {
+              "kind": "contains",
+              "value": "e+"
+            }
+          },
+          {
+            "op": "call",
+            "on": "calc",
+            "name": "format_result",
+            "args": [
+              1e-11
+            ],
+            "as": "small"
+          },
+          {
+            "op": "assert",
+            "on": "small",
+            "expect": {
+              "kind": "contains",
+              "value": "e-"
+            }
+          },
+          {
+            "op": "call",
+            "on": "calc",
+            "name": "format_result",
+            "args": [
+              0.0
+            ],
+            "as": "zero"
+          },
+          {
+            "op": "assert",
+            "on": "zero",
+            "expect": {
+              "kind": "eq",
+              "value": "0"
+            }
+          }
+        ],
+        "id": "R11C01",
+        "status": "PASS",
+        "actual": "0",
+        "expected": {
+          "kind": "eq",
+          "value": "0"
+        },
+        "step": 7,
+        "ms": 0.968
+      }
+    },
+    {
+      "key": "R12",
+      "occurrences": [
+        "balanced/B10"
+      ],
+      "original_id": "B10",
+      "classification": "candidate_defect",
+      "reason": "Same continuous-calculation defect as R09: after 2+3=5 the operator '×' is placed in history while current stays '5', so the following '4' is appended to give '54' and calculate() returns 54 instead of 20. The trailing clear_entry assertion is fine; the failure is caused by the SUT's post-result operator handling, not by the test.",
+      "repair": null
+    },
+    {
+      "key": "R13",
+      "occurrences": [
+        "balanced/B12"
+      ],
+      "original_id": "B12",
+      "classification": "ambiguous_requirement",
+      "reason": "tan(90°) is mathematically undefined, but the task explicitly notes that tangent singularity handling may be ambiguous. The SUT returns a large finite float (1.633e16) rather than an error, which is a defensible floating-point behavior; the case itself labels the numeric-type assertion as an assumption. Because the specification does not mandate an error for tan(90), this is an ambiguous requirement rather than a clear defect or a test-construction error.",
+      "repair": null
+    }
+  ],
+  "coverage": 13,
+  "repairs": [
+    {
+      "title": "Parentheses override precedence",
+      "category": "normal",
+      "rationale": "Parenthesized addition must be evaluated before multiplication: (2 + 3) × 4 = 20.",
+      "target": "calculator-project/python/calculator.py",
+      "steps": [
+        {
+          "op": "new",
+          "class": "Calculator",
+          "as": "calc",
+          "args": []
+        },
+        {
+          "op": "call",
+          "on": "calc",
+          "name": "input_operator",
+          "args": [
+            "("
+          ]
+        },
+        {
+          "op": "call",
+          "on": "calc",
+          "name": "input_number",
+          "args": [
+            "2"
+          ]
+        },
+        {
+          "op": "call",
+          "on": "calc",
+          "name": "input_operator",
+          "args": [
+            "+"
+          ]
+        },
+        {
+          "op": "call",
+          "on": "calc",
+          "name": "input_number",
+          "args": [
+            "3"
+          ]
+        },
+        {
+          "op": "call",
+          "on": "calc",
+          "name": "input_operator",
+          "args": [
+            ")"
+          ]
+        },
+        {
+          "op": "call",
+          "on": "calc",
+          "name": "input_operator",
+          "args": [
+            "×"
+          ]
+        },
+        {
+          "op": "call",
+          "on": "calc",
+          "name": "input_number",
+          "args": [
+            "4"
+          ]
+        },
+        {
+          "op": "call",
+          "on": "calc",
+          "name": "calculate",
+          "args": []
+        },
+        {
+          "op": "assert",
+          "on": "calc",
+          "name": "current",
+          "expect": {
+            "kind": "eq",
+            "value": "20"
+          }
+        }
+      ],
+      "id": "R01C01",
+      "status": "PASS",
+      "actual": "20",
+      "expected": {
+        "kind": "eq",
+        "value": "20"
+      },
+      "step": 10,
+      "ms": 3.251
+    },
+    {
+      "title": "Factorial of nonnegative integer",
+      "category": "normal",
+      "rationale": "5! = 120 by definition of factorial.",
+      "target": "calculator-project/python/calculator.py",
+      "steps": [
+        {
+          "op": "new",
+          "class": "Calculator",
+          "as": "calc",
+          "args": []
+        },
+        {
+          "op": "call",
+          "on": "calc",
+          "name": "input_function",
+          "args": [
+            "factorial"
+          ]
+        },
+        {
+          "op": "call",
+          "on": "calc",
+          "name": "input_number",
+          "args": [
+            "5"
+          ]
+        },
+        {
+          "op": "call",
+          "on": "calc",
+          "name": "input_operator",
+          "args": [
+            ")"
+          ]
+        },
+        {
+          "op": "call",
+          "on": "calc",
+          "name": "calculate",
+          "args": []
+        },
+        {
+          "op": "assert",
+          "on": "calc",
+          "name": "current",
+          "expect": {
+            "kind": "eq",
+            "value": "120"
+          }
+        }
+      ],
+      "id": "R02C01",
+      "status": "PASS",
+      "actual": "120",
+      "expected": {
+        "kind": "eq",
+        "value": "120"
+      },
+      "step": 6,
+      "ms": 3.633
+    },
+    {
+      "title": "Sine in degree mode",
+      "category": "normal",
+      "rationale": "In DEG mode, sin(30°) = 0.5.",
+      "target": "calculator-project/python/calculator.py",
+      "steps": [
+        {
+          "op": "new",
+          "class": "Calculator",
+          "as": "calc",
+          "args": []
+        },
+        {
+          "op": "call",
+          "on": "calc",
+          "name": "input_function",
+          "args": [
+            "sin"
+          ]
+        },
+        {
+          "op": "call",
+          "on": "calc",
+          "name": "input_number",
+          "args": [
+            "3"
+          ]
+        },
+        {
+          "op": "call",
+          "on": "calc",
+          "name": "input_number",
+          "args": [
+            "0"
+          ]
+        },
+        {
+          "op": "call",
+          "on": "calc",
+          "name": "input_operator",
+          "args": [
+            ")"
+          ]
+        },
+        {
+          "op": "call",
+          "on": "calc",
+          "name": "calculate",
+          "args": []
+        },
+        {
+          "op": "assert",
+          "on": "calc",
+          "name": "current",
+          "expect": {
+            "kind": "approx",
+            "value": 0.5
+          }
+        }
+      ],
+      "id": "R03C01",
+      "status": "PASS",
+      "actual": "0.5",
+      "expected": {
+        "kind": "approx",
+        "value": 0.5
+      },
+      "step": 7,
+      "ms": 3.064
+    },
+    {
+      "title": "Cosine in radian mode after toggle",
+      "category": "state",
+      "rationale": "After toggling from DEG to RAD, cos(π) = -1; this checks mode state affects evaluation.",
+      "target": "calculator-project/python/calculator.py",
+      "steps": [
+        {
+          "op": "new",
+          "class": "Calculator",
+          "as": "calc",
+          "args": []
+        },
+        {
+          "op": "call",
+          "on": "calc",
+          "name": "toggle_mode",
+          "args": []
+        },
+        {
+          "op": "call",
+          "on": "calc",
+          "name": "input_function",
+          "args": [
+            "cos"
+          ]
+        },
+        {
+          "op": "call",
+          "on": "calc",
+          "name": "input_constant",
+          "args": [
+            "π"
+          ]
+        },
+        {
+          "op": "call",
+          "on": "calc",
+          "name": "input_operator",
+          "args": [
+            ")"
+          ]
+        },
+        {
+          "op": "call",
+          "on": "calc",
+          "name": "calculate",
+          "args": []
+        },
+        {
+          "op": "assert",
+          "on": "calc",
+          "name": "current",
+          "expect": {
+            "kind": "approx",
+            "value": -1
+          }
+        }
+      ],
+      "id": "R04C01",
+      "status": "PASS",
+      "actual": "-1",
+      "expected": {
+        "kind": "approx",
+        "value": -1
+      },
+      "step": 7,
+      "ms": 3.16
+    },
+    {
+      "title": "Logarithm and natural logarithm of one",
+      "category": "boundary",
+      "rationale": "log10(1) = 0 and ln(1) = 0 are exact boundary values for logarithmic functions.",
+      "target": "calculator-project/python/calculator.py",
+      "steps": [
+        {
+          "op": "new",
+          "class": "Calculator",
+          "as": "calc",
+          "args": []
+        },
+        {
+          "op": "call",
+          "on": "calc",
+          "name": "input_function",
+          "args": [
+            "log"
+          ]
+        },
+        {
+          "op": "call",
+          "on": "calc",
+          "name": "input_number",
+          "args": [
+            "1"
+          ]
+        },
+        {
+          "op": "call",
+          "on": "calc",
+          "name": "input_operator",
+          "args": [
+            ")"
+          ]
+        },
+        {
+          "op": "call",
+          "on": "calc",
+          "name": "calculate",
+          "args": []
+        },
+        {
+          "op": "assert",
+          "on": "calc",
+          "name": "current",
+          "expect": {
+            "kind": "eq",
+            "value": "0"
+          }
+        },
+        {
+          "op": "call",
+          "on": "calc",
+          "name": "clear_all",
+          "args": []
+        },
+        {
+          "op": "call",
+          "on": "calc",
+          "name": "input_function",
+          "args": [
+            "ln"
+          ]
+        },
+        {
+          "op": "call",
+          "on": "calc",
+          "name": "input_number",
+          "args": [
+            "1"
+          ]
+        },
+        {
+          "op": "call",
+          "on": "calc",
+          "name": "input_operator",
+          "args": [
+            ")"
+          ]
+        },
+        {
+          "op": "call",
+          "on": "calc",
+          "name": "calculate",
+          "args": []
+        },
+        {
+          "op": "assert",
+          "on": "calc",
+          "name": "current",
+          "expect": {
+            "kind": "eq",
+            "value": "0"
+          }
+        }
+      ],
+      "id": "R05C01",
+      "status": "PASS",
+      "actual": "0",
+      "expected": {
+        "kind": "eq",
+        "value": "0"
+      },
+      "step": 12,
+      "ms": 3.86
+    },
+    {
+      "title": "Formatting large result above 1e15 uses scientific notation",
+      "category": "boundary",
+      "rationale": "The specified formatter uses scientific notation for magnitudes strictly above 1e15; 1e15 + 1 is above the boundary and should be formatted in scientific notation.",
+      "target": "calculator-project/python/calculator.py",
+      "steps": [
+        {
+          "op": "new",
+          "class": "Calculator",
+          "as": "calc",
+          "args": []
+        },
+        {
+          "op": "call",
+          "on": "calc",
+          "name": "format_result",
+          "args": [
+            1000000000000001.0
+          ],
+          "as": "result"
+        },
+        {
+          "op": "assert",
+          "on": "result",
+          "expect": {
+            "kind": "contains",
+            "value": "e+"
+          }
+        }
+      ],
+      "id": "R08C01",
+      "status": "PASS",
+      "actual": "1.000000e+15",
+      "expected": {
+        "kind": "contains",
+        "value": "e+"
+      },
+      "step": 3,
+      "ms": 0.887
+    },
+    {
+      "title": "Pure expression constants and nested functions in RAD mode",
+      "category": "normal",
+      "rationale": "sqrt(abs(-16))=4 regardless of mode; sin(π/6)=0.5 only in RAD mode, so the calculator is switched to RAD before evaluating the trigonometric expression.",
+      "target": "calculator-project/python/calculator.py",
+      "steps": [
+        {
+          "op": "new",
+          "class": "Calculator",
+          "as": "calc",
+          "args": []
+        },
+        {
+          "op": "call",
+          "on": "calc",
+          "name": "evaluate_expression",
+          "args": [
+            "sqrt(abs(-16))"
+          ],
+          "as": "r1"
+        },
+        {
+          "op": "assert",
+          "on": "r1",
+          "expect": {
+            "kind": "approx",
+            "value": 4
+          }
+        },
+        {
+          "op": "call",
+          "on": "calc",
+          "name": "toggle_mode",
+          "args": []
+        },
+        {
+          "op": "call",
+          "on": "calc",
+          "name": "evaluate_expression",
+          "args": [
+            "sin(π / 6)"
+          ],
+          "as": "r2"
+        },
+        {
+          "op": "assert",
+          "on": "r2",
+          "expect": {
+            "kind": "approx",
+            "value": 0.5
+          }
+        }
+      ],
+      "id": "R10C01",
+      "status": "PASS",
+      "actual": 0.49999999999999994,
+      "expected": {
+        "kind": "approx",
+        "value": 0.5
+      },
+      "step": 6,
+      "ms": 3.233
+    },
+    {
+      "title": "Formatting large and small numeric results at the scientific-notation boundary",
+      "category": "boundary",
+      "rationale": "Values strictly above 1e15 or strictly below 1e-10 use scientific notation; 1e15 itself is not above the threshold and may be shown as an integer; zero remains '0'.",
+      "target": "calculator-project/python/calculator.py",
+      "steps": [
+        {
+          "op": "new",
+          "class": "Calculator",
+          "as": "calc",
+          "args": []
+        },
+        {
+          "op": "call",
+          "on": "calc",
+          "name": "format_result",
+          "args": [
+            1000000000000001.0
+          ],
+          "as": "large"
+        },
+        {
+          "op": "assert",
+          "on": "large",
+          "expect": {
+            "kind": "contains",
+            "value": "e+"
+          }
+        },
+        {
+          "op": "call",
+          "on": "calc",
+          "name": "format_result",
+          "args": [
+            1e-11
+          ],
+          "as": "small"
+        },
+        {
+          "op": "assert",
+          "on": "small",
+          "expect": {
+            "kind": "contains",
+            "value": "e-"
+          }
+        },
+        {
+          "op": "call",
+          "on": "calc",
+          "name": "format_result",
+          "args": [
+            0.0
+          ],
+          "as": "zero"
+        },
+        {
+          "op": "assert",
+          "on": "zero",
+          "expect": {
+            "kind": "eq",
+            "value": "0"
+          }
+        }
+      ],
+      "id": "R11C01",
+      "status": "PASS",
+      "actual": "0",
+      "expected": {
+        "kind": "eq",
+        "value": "0"
+      },
+      "step": 7,
+      "ms": 0.968
+    }
+  ],
+  "api_calls": [
+    {
+      "tag": "review-1",
+      "model": "deepseek-flash",
+      "request_id": "ab5689fc-5fb0-4dc1-bf80-8fcf614d6098",
+      "usage": {
+        "prompt_tokens": 5812,
+        "completion_tokens": 2408,
+        "total_tokens": 8220,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 5812
+      },
+      "finish_reason": "stop",
+      "seconds": 8.89
+    },
+    {
+      "tag": "review-2",
+      "model": "deepseek-flash",
+      "request_id": "0f64e1d2-5469-4efb-b4b7-386071ef5f75",
+      "usage": {
+        "prompt_tokens": 4558,
+        "completion_tokens": 1316,
+        "total_tokens": 5874,
+        "prompt_tokens_details": {
+          "cached_tokens": 2560
+        },
+        "prompt_cache_hit_tokens": 2560,
+        "prompt_cache_miss_tokens": 1998
+      },
+      "finish_reason": "stop",
+      "seconds": 6.733
+    },
+    {
+      "tag": "review-2-retry1",
+      "model": "deepseek-flash",
+      "request_id": "5f1dbc99-20a1-4754-9254-f06929755822",
+      "usage": {
+        "prompt_tokens": 4558,
+        "completion_tokens": 1257,
+        "total_tokens": 5815,
+        "prompt_tokens_details": {
+          "cached_tokens": 4352
+        },
+        "prompt_cache_hit_tokens": 4352,
+        "prompt_cache_miss_tokens": 206
+      },
+      "finish_reason": "stop",
+      "seconds": 5.967
+    }
+  ],
+  "note": "Advisory model triage; independent human/domain review needed. Raw original experiment never overwritten."
+}

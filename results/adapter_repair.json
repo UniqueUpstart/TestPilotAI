@@ -1,0 +1,39 @@
+{
+  "rows": [
+    {
+      "title": "Reject negative initial stock",
+      "category": "constructor",
+      "rationale": "README requires nonnegative integer",
+      "target": "inventory.cjs",
+      "steps": [
+        {
+          "op": "throws_new",
+          "class": "Stock",
+          "args": [
+            -1
+          ],
+          "error": "RangeError"
+        }
+      ],
+      "id": "J01",
+      "status": "PASS",
+      "actual": "RangeError",
+      "expected": {
+        "kind": "exception",
+        "value": "RangeError"
+      },
+      "step": 1,
+      "ms": 2.956
+    }
+  ],
+  "trace": {},
+  "tools": [
+    {
+      "tool": "js-dsl-worker",
+      "count": 1,
+      "exit": 0,
+      "seconds": 0.094,
+      "error": null
+    }
+  ]
+}

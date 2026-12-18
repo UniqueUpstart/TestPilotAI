@@ -1,0 +1,10 @@
+PASS replay calculator-source baseline 24
+PASS replay calculator-source oneshot 24
+PASS replay calculator-source adaptive 24
+PASS replay calculator-source balanced 24
+PASS replay inventory-js balanced 12
+PASS JavaScript constructor exception repair
+PASS schema guard, credential-free worker environment, ZIP path and secret-file exclusion
+PASS HTTP home, evidence, review, inspect, ZIP, trust guard, replay job/poll
+PASS actual public GitHub archive download and static scan: https://github.com/pallets/markupsafe main; 29 source/doc/config files, Python 12/C 1; focus markupsafe-main/src/markupsafe/__init__.py. Not executed or used in quantitative benchmark.
+NOTE browser binary unavailable in execution environment; browser rendering was not claimed. Frontend JavaScript syntax checked with Node.js.
