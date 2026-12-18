@@ -1,0 +1,80 @@
+# Python 字节码与工具缓存
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.pyre/
+.hypothesis/
+.tox/
+.nox/
+.coverage
+.coverage.*
+coverage.xml
+htmlcov/
+
+# Python 虚拟环境与打包产物
+.venv/
+venv/
+ENV/
+.eggs/
+*.egg-info/
+build/
+dist/
+
+# Node.js 依赖与包管理器日志
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# TestPilot AI 运行时产物
+/tmp/
+.testpilot/
+.testpilot-ai/
+attachments-private/
+.testpilot-tmp-*
+/new-results/
+/run.json
+/inventory-run.json
+
+# 示例项目的编译产物
+*.class
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+*.o
+*.obj
+*.a
+*.lib
+*.dll
+*.so
+*.dylib
+*.exe
+
+# 日志、临时文件与本地敏感信息
+*.log
+*.tmp
+*.temp
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+credentials.json
+secrets.json
+
+# 编辑器与操作系统文件
+.vscode/
+.idea/
+.fleet/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+desktop.ini
